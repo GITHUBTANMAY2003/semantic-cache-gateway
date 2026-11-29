@@ -3,7 +3,7 @@
 import httpx
 import pytest
 import redis
-from conftest import BASE, FakeEmbedder, vector_at
+from conftest import BASE, FakeEmbedder, FakeVerifier, vector_at
 
 from gateway.cache import MemoryStore
 from gateway.main import create_app
@@ -129,7 +129,8 @@ async def test_startup_without_redis_does_not_crash(settings, embedder, upstream
     settings.redis_url = "redis://localhost:1"  # nothing listens there
     upstream.post("/chat/completions").respond(200, json=RESPONSE)
     async with httpx.AsyncClient() as upstream_client:
-        app = create_app(settings, http_client=upstream_client, embedder=embedder)
+        # Embedder and verifier passed in, so the lifespan only tries Redis and never loads a model.
+        app = create_app(settings, http_client=upstream_client, embedder=embedder, verifier=FakeVerifier(0.0))
         # ASGITransport does not run the lifespan, so run it by hand.
         async with app.router.lifespan_context(app):
             assert app.state.store is None

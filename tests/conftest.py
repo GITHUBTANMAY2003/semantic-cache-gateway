@@ -1,5 +1,6 @@
 """Shared test fixtures and helpers: a fake upstream (respx), a client that calls our app in
-memory, a fake clock and fake embedders. Tests need neither Ollama, a server nor the real model."""
+memory, a fake clock, fake embedders and a fake verifier. Tests need neither Ollama, a server
+nor the real models."""
 
 import hashlib
 import math
@@ -53,6 +54,18 @@ class HashEmbedder:
         rng = np.random.default_rng(seed)
         v = rng.standard_normal(EMBED_DIM)
         return (v / np.linalg.norm(v)).astype(np.float32)
+
+
+class FakeVerifier:
+    """Lets tests choose the verifier's answer exactly."""
+
+    def __init__(self, score: float):
+        self._score = score
+        self.calls: list[tuple[str, str]] = []
+
+    def score(self, a: str, b: str) -> float:
+        self.calls.append((a, b))
+        return self._score
 
 
 class FakeClock:

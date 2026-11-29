@@ -1,7 +1,8 @@
 """The FastAPI app: OpenAI-compatible routes in front of the upstream LLM.
 Apps use the gateway by changing only their base_url. A chat request is checked in this order:
 skip rules (bypass), exact cache, semantic cache (nearest stored prompt in the same context),
-and only then the upstream, whose complete answers are stored for later requests.
+verified cache (grey zone: a cross-encoder confirms the match), and only then the upstream,
+whose complete answers are stored for later requests.
 The cache is optional: if the store or embedder fails, the request is forwarded (X-Cache: BYPASS)."""
 
 import asyncio
@@ -36,6 +37,7 @@ def create_app(
     http_client: httpx.AsyncClient | None = None,
     store: CacheStore | None = None,
     embedder=None,
+    verifier=None,
 ) -> FastAPI:
     settings = settings or Settings()
 
@@ -58,6 +60,15 @@ def create_app(
             from gateway.embedder import Embedder
 
             app.state.embedder = Embedder(settings.embed_model)  # ~2 s, once at startup
+        if settings.verifier_enabled and app.state.verifier is None:
+            try:
+                # Imported here for the same reason as the Embedder: tests never import torch.
+                from gateway.verifier import Verifier
+
+                app.state.verifier = Verifier(settings.verifier_model)  # ~1-2 s, once at startup
+            except Exception:
+                # The verifier stays None, so grey-zone requests miss instead of failing.
+                logger.exception("verifier failed to load; grey zone will miss")
         if http_client is not None:
             # Passed in by the caller (tests), so the caller also closes it.
             yield
@@ -71,6 +82,7 @@ def create_app(
     app.state.http_client = http_client
     app.state.store = store
     app.state.embedder = embedder
+    app.state.verifier = verifier
     app.state.stats = Stats()
 
     # These handlers cover every route. Timeouts are a subclass of RequestError;
@@ -92,6 +104,7 @@ def create_app(
         client = app.state.http_client
         store = app.state.store
         embedder = app.state.embedder
+        verifier = app.state.verifier
         stats = app.state.stats
         reason = bypass_reason(body, request.headers, settings.max_cache_temperature)
 
@@ -131,12 +144,26 @@ def create_app(
                 vector = await asyncio.to_thread(embedder.embed, text)
                 # nearest only searches entries with the same ctx, so it never crosses models or system prompts.
                 found = await asyncio.to_thread(store.nearest, ctx, vector)
+                # Kept for the MISS response's headers: lets the benchmark see why each request missed.
+                similarity = None
+                verifier_score = None
                 if found is not None:
                     entry, similarity = found
                     if similarity >= settings.tau_high:
                         stats.record("HIT-SEMANTIC", entry.completion_tokens, entry.upstream_ms)
                         headers = {"X-Cache": "HIT-SEMANTIC", "X-Cache-Similarity": f"{similarity:.4f}"}
                         return JSONResponse(content=entry.response, headers=headers)
+                    elif settings.verifier_enabled and verifier is not None and similarity >= settings.tau_low:
+                        # Grey zone: the cross-encoder decides. CPU work, so off the event loop too.
+                        verifier_score = await asyncio.to_thread(verifier.score, text, entry.prompt)
+                        if verifier_score >= settings.p_verify:
+                            stats.record("HIT-VERIFIED", entry.completion_tokens, entry.upstream_ms)
+                            headers = {
+                                "X-Cache": "HIT-VERIFIED",
+                                "X-Cache-Similarity": f"{similarity:.4f}",
+                                "X-Cache-Verifier": f"{verifier_score:.4f}",
+                            }
+                            return JSONResponse(content=entry.response, headers=headers)
             except Exception:
                 logger.exception("cache lookup failed; forwarding to upstream")
                 reason = "cache-error"
@@ -172,7 +199,12 @@ def create_app(
 
         # A miss whether or not it was stored.
         stats.record("MISS")
-        return JSONResponse(status_code=status, content=data, headers={"X-Cache": "MISS"})
+        headers = {"X-Cache": "MISS"}
+        if similarity is not None:
+            headers["X-Cache-Similarity"] = f"{similarity:.4f}"
+        if verifier_score is not None:
+            headers["X-Cache-Verifier"] = f"{verifier_score:.4f}"
+        return JSONResponse(status_code=status, content=data, headers=headers)
 
     @app.get("/v1/models")
     async def models():

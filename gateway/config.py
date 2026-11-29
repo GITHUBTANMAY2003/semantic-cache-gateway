@@ -17,6 +17,13 @@ class Settings(BaseSettings):
     cache_ttl_seconds: int = 86400
     # Similarity at or above this is a direct hit (the founder's 98%).
     tau_high: float = 0.98
+    # Start of the grey zone [tau_low, tau_high), where the verifier decides; tuned in Task 10.
+    tau_low: float = 0.85
+    # Verifier probability needed for a grey-zone hit; tuned in Task 10.
+    p_verify: float = 0.8
+    # False = "pure tau_high" mode (no grey zone), used in the benchmark.
+    verifier_enabled: bool = True
+    verifier_model: str = "cross-encoder/quora-distilroberta-base"
     # 384-d vectors, small enough to run on CPU.
     embed_model: str = "BAAI/bge-small-en-v1.5"
     redis_url: str = "redis://localhost:6379"
