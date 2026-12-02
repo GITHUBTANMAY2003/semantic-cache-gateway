@@ -1,6 +1,8 @@
 """App-level tests for the grey zone: tau_low <= similarity < tau_high hits only if the
 verifier agrees. FakeEmbedder sets each similarity exactly; FakeVerifier sets the verifier's answer."""
 
+from urllib.parse import unquote
+
 import httpx
 import pytest
 from conftest import BASE, FakeEmbedder, FakeVerifier, vector_at
@@ -77,7 +79,8 @@ async def test_grey_zone_verifier_agrees_is_verified_hit(client, upstream):
 
 
 @pytest.mark.parametrize("verifier", [FakeVerifier(0.3)])
-async def test_grey_zone_verifier_disagrees_is_miss(client, upstream):
+async def test_grey_zone_verifier_disagrees_is_miss(client, upstream, settings):
+    settings.debug_headers = True  # MISS similarity/verifier headers are debug-only
     route = upstream.post("/chat/completions").respond(200, json=RESPONSE)
     await client.post("/v1/chat/completions", json=req(Q))
     r2 = await client.post("/v1/chat/completions", json=req(G))
@@ -87,7 +90,8 @@ async def test_grey_zone_verifier_disagrees_is_miss(client, upstream):
     assert r2.headers["x-cache-verifier"] == "0.3000"
 
 
-async def test_below_tau_low_is_miss_without_verifier(client, upstream, verifier):
+async def test_below_tau_low_is_miss_without_verifier(client, upstream, verifier, settings):
+    settings.debug_headers = True  # MISS similarity header is debug-only
     upstream.post("/chat/completions").respond(200, json=RESPONSE)
     await client.post("/v1/chat/completions", json=req(Q))
     r2 = await client.post("/v1/chat/completions", json=req(L))
@@ -151,3 +155,46 @@ async def test_first_request_has_no_similarity_header(client, upstream):
     r = await client.post("/v1/chat/completions", json=req(Q))
     assert r.headers["x-cache"] == "MISS"
     assert "x-cache-similarity" not in r.headers
+
+
+async def test_verified_hit_matched_prompt_only_with_debug(client, upstream, settings):
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r_off = await client.post("/v1/chat/completions", json=req(G))
+    assert r_off.headers["x-cache"] == "HIT-VERIFIED"
+    # Without debug the hit still shows its scores, but not the other user's prompt.
+    assert r_off.headers["x-cache-similarity"] == "0.9200"
+    assert r_off.headers["x-cache-verifier"] == "0.9000"
+    assert "x-cache-matched-prompt" not in r_off.headers
+    settings.debug_headers = True
+    r_on = await client.post("/v1/chat/completions", json=req(G))
+    assert unquote(r_on.headers["x-cache-matched-prompt"]) == Q
+
+
+async def test_miss_has_no_score_headers_without_debug(client, upstream):
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r2 = await client.post("/v1/chat/completions", json=req(L))
+    assert r2.headers["x-cache"] == "MISS"
+    assert "x-cache-similarity" not in r2.headers
+    assert "x-cache-verifier" not in r2.headers
+
+
+async def test_bypass_reason_header_only_with_debug(client, upstream, settings):
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    hot = {**req(Q), "temperature": 0.9}
+    r_off = await client.post("/v1/chat/completions", json=hot)
+    assert r_off.headers["x-cache"] == "BYPASS"
+    assert "x-cache-bypass-reason" not in r_off.headers
+    settings.debug_headers = True
+    r_on = await client.post("/v1/chat/completions", json=hot)
+    assert r_on.headers["x-cache-bypass-reason"] == "temperature"
+
+
+@pytest.mark.parametrize("verifier", [BrokenVerifier()])
+async def test_cache_error_bypass_reason_with_debug(client, upstream, settings):
+    settings.debug_headers = True
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r2 = await client.post("/v1/chat/completions", json=req(G))
+    assert r2.headers["x-cache-bypass-reason"] == "cache-error"

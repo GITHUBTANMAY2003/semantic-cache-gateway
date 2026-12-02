@@ -10,6 +10,7 @@ import logging
 import secrets
 import time
 from contextlib import asynccontextmanager
+from urllib.parse import quote
 from uuid import uuid4
 
 import httpx
@@ -117,11 +118,14 @@ def create_app(
             else:
                 media_type = upstream_response.headers.get("content-type")
             stats.record("BYPASS")
+            headers = {"X-Cache": "BYPASS"}
+            if settings.debug_headers:
+                headers["X-Cache-Bypass-Reason"] = reason
             return StreamingResponse(
                 relay_stream(upstream_response),
                 status_code=upstream_response.status_code,
                 media_type=media_type,
-                headers={"X-Cache": "BYPASS"},
+                headers=headers,
             )
 
         if reason is None and store is None:
@@ -138,7 +142,11 @@ def create_app(
                 entry = await asyncio.to_thread(store.get_exact, key)
                 if entry is not None:
                     stats.record("HIT-EXACT", entry.completion_tokens, entry.upstream_ms)
-                    return JSONResponse(content=entry.response, headers={"X-Cache": "HIT-EXACT"})
+                    headers = {"X-Cache": "HIT-EXACT"}
+                    if settings.debug_headers:
+                        # URL-encoded because header values must be plain ASCII and prompts can hold anything.
+                        headers["X-Cache-Matched-Prompt"] = quote(entry.prompt)
+                    return JSONResponse(content=entry.response, headers=headers)
 
                 # Embedding is CPU work (~10-30 ms), so it runs off the event loop like the store calls.
                 vector = await asyncio.to_thread(embedder.embed, text)
@@ -152,6 +160,8 @@ def create_app(
                     if similarity >= settings.tau_high:
                         stats.record("HIT-SEMANTIC", entry.completion_tokens, entry.upstream_ms)
                         headers = {"X-Cache": "HIT-SEMANTIC", "X-Cache-Similarity": f"{similarity:.4f}"}
+                        if settings.debug_headers:
+                            headers["X-Cache-Matched-Prompt"] = quote(entry.prompt)
                         return JSONResponse(content=entry.response, headers=headers)
                     elif settings.verifier_enabled and verifier is not None and similarity >= settings.tau_low:
                         # Grey zone: the cross-encoder decides. CPU work, so off the event loop too.
@@ -163,6 +173,8 @@ def create_app(
                                 "X-Cache-Similarity": f"{similarity:.4f}",
                                 "X-Cache-Verifier": f"{verifier_score:.4f}",
                             }
+                            if settings.debug_headers:
+                                headers["X-Cache-Matched-Prompt"] = quote(entry.prompt)
                             return JSONResponse(content=entry.response, headers=headers)
             except Exception:
                 logger.exception("cache lookup failed; forwarding to upstream")
@@ -172,7 +184,10 @@ def create_app(
         if reason is not None:
             status, data, _elapsed_ms = await forward_chat(client, settings, body)
             stats.record("BYPASS")
-            return JSONResponse(status_code=status, content=data, headers={"X-Cache": "BYPASS"})
+            headers = {"X-Cache": "BYPASS"}
+            if settings.debug_headers:
+                headers["X-Cache-Bypass-Reason"] = reason
+            return JSONResponse(status_code=status, content=data, headers=headers)
 
         status, data, elapsed_ms = await forward_chat(client, settings, body)
 
@@ -200,9 +215,10 @@ def create_app(
         # A miss whether or not it was stored.
         stats.record("MISS")
         headers = {"X-Cache": "MISS"}
-        if similarity is not None:
+        # Scores on a miss show why it missed; only the benchmark should see them.
+        if settings.debug_headers and similarity is not None:
             headers["X-Cache-Similarity"] = f"{similarity:.4f}"
-        if verifier_score is not None:
+        if settings.debug_headers and verifier_score is not None:
             headers["X-Cache-Verifier"] = f"{verifier_score:.4f}"
         return JSONResponse(status_code=status, content=data, headers=headers)
 

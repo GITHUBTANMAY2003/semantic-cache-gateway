@@ -33,3 +33,6 @@ class Settings(BaseSettings):
     cache_backend: str = "redis"
     # Empty means the admin endpoint is disabled.
     admin_token: str = ""
+    # Extra response headers for benchmarks; off in normal use, so clients don't learn
+    # how close their question was to someone else's.
+    debug_headers: bool = False

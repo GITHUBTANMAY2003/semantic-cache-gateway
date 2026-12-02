@@ -1,6 +1,8 @@
 """App-level tests for the semantic cache: a paraphrase in the same context is served from
 the cache only when its similarity reaches tau_high. FakeEmbedder sets each similarity exactly."""
 
+from urllib.parse import unquote
+
 import httpx
 import numpy as np
 import pytest
@@ -124,3 +126,38 @@ async def test_semantic_hit_is_not_stored_again(client, upstream, store):
     r2 = await client.post("/v1/chat/completions", json=req(P99))
     assert r2.headers["x-cache"] == "HIT-SEMANTIC"
     assert store.count() == 1
+
+
+# Debug headers (benchmarks only): off by default, so clients learn nothing about other users' prompts.
+async def test_matched_prompt_header_only_with_debug(client, upstream, settings):
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r_off = await client.post("/v1/chat/completions", json=req(P99))
+    assert r_off.headers["x-cache"] == "HIT-SEMANTIC"
+    assert "x-cache-matched-prompt" not in r_off.headers
+    settings.debug_headers = True  # the app holds this same settings object
+    r_on = await client.post("/v1/chat/completions", json=req(P99))
+    assert unquote(r_on.headers["x-cache-matched-prompt"]) == Q
+
+
+async def test_matched_prompt_header_on_exact_hit_is_url_encoded(client, upstream, settings):
+    settings.debug_headers = True
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r2 = await client.post("/v1/chat/completions", json=req(Q))
+    assert r2.headers["x-cache"] == "HIT-EXACT"
+    assert r2.headers["x-cache-matched-prompt"] == "How%20do%20I%20reset%20my%20password%3F"
+
+
+async def test_miss_similarity_header_only_with_debug(client, upstream, settings, store):
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=req(Q))
+    r_off = await client.post("/v1/chat/completions", json=req(P95))
+    assert r_off.headers["x-cache"] == "MISS"
+    assert "x-cache-similarity" not in r_off.headers
+    settings.debug_headers = True
+    store.clear()  # so P95 is a miss again, next to Q
+    await client.post("/v1/chat/completions", json=req(Q))
+    r_on = await client.post("/v1/chat/completions", json=req(P95))
+    assert r_on.headers["x-cache"] == "MISS"
+    assert r_on.headers["x-cache-similarity"] == "0.9500"

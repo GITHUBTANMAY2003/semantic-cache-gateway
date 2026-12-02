@@ -1,0 +1,101 @@
+i,text,intent,status,x_cache,bypass_reason,similarity,verifier,matched_prompt,matched_intent,latency_ms,completion_tokens,finish_reason
+0,want assistance notifying of issues with a registration,registration_problems,200,MISS,,,,,,1307.6,37,stop
+1,i want assistance checking the termination penalties,check_cancellation_fee,200,MISS,,0.7022,,,,392.7,13,stop
+2,i need assistance to cancel order 31229,cancel_order,200,BYPASS,identifier,,,,,2172.1,93,stop
+3,i have to use the business account will ya help me,switch_account,200,MISS,,0.6659,,,,390.5,13,stop
+4,what do i have to do to speak with somebody,contact_human_agent,200,MISS,,0.6432,,,,1247.3,47,stop
+5,what do I need to do to call customer assistance?,contact_customer_service,200,MISS,,0.7251,,,,1669.9,55,stop
+6,I have to file a customer claim,complaint,200,MISS,,0.7497,,,,1920.0,77,stop
+7,"I have  to locate my bill #00108, help me",check_invoice,200,BYPASS,identifier,,,,,366.9,13,stop
+8,i dont know what to do to change to the business account,switch_account,200,MISS,,0.8683,,,,1594.8,66,stop
+9,I cannot find the early exit charge,check_cancellation_fee,200,MISS,,0.7678,,,,584.7,21,stop
+10,how to submit my feedback about your company?,review,200,MISS,,0.6365,,,,1266.2,53,stop
+11,is it possible to switch to the premium account,switch_account,200,MISS,,0.7118,,,,672.5,26,stop
+12,I want to know more about the subscription to the newsletter,newsletter_subscription,200,MISS,,0.6658,,,,1369.5,50,stop
+13,want assistance to change my delivery address,change_shipping_address,200,MISS,,0.7007,,,,822.8,29,stop
+14,assistance buying some of your article,place_order,200,MISS,,0.7173,,,,1131.7,45,stop
+15,i have to see how soon can i expect the shipmrnt i need help,delivery_period,200,MISS,,0.6874,,,,1044.1,42,stop
+16,I want to switch an article of purchase ORD-35729,change_order,200,BYPASS,identifier,,,,,1019.1,36,stop
+17,I have problems with cancelling purchase ORD-91922,cancel_order,200,BYPASS,identifier,,,,,710.5,26,stop
+18,see the early exit penalties,check_cancellation_fee,200,MISS,,0.8008,,,,1046.3,37,stop
+19,help lodging a consumer claim,complaint,200,MISS,,0.8198,,,,2292.4,94,stop
+20,i have to lodge a complaint against ur business,complaint,200,MISS,,0.8069,,,,782.1,31,stop
+21,I want to ask for rebates,get_refund,200,MISS,,0.7142,,,,740.7,30,stop
+22,help me to purchase some of your article,place_order,200,HIT-VERIFIED,,0.9684,0.9530,assistance buying some of your article,place_order,486.7,45,stop
+23,would it be possible to cancel purchase 90534?,cancel_order,200,BYPASS,identifier,,,,,382.0,13,stop
+24,how do I inform of a trouble with payments?,payment_issue,200,MISS,,0.7795,,,,1242.5,51,stop
+25,need help seeing in which situations can I request refunds,check_refund_policy,200,MISS,,0.7495,,,,6248.1,256,length
+26,I need help entering the bloody secondary shipping address,set_up_shipping_address,200,MISS,,0.7970,,,,1269.2,41,stop
+27,assistance notifying of a signup problem,registration_problems,200,MISS,,0.8509,,,,1124.5,44,stop
+28,i have an error setting up my shipping address,set_up_shipping_address,200,MISS,,0.8184,,,,1207.1,46,stop
+29,assistance to unsubscribe from your company newsletter,newsletter_subscription,200,MISS,,0.7602,,,,1055.5,35,stop
+30,I want to know more about shipping periods,delivery_period,200,MISS,,0.8076,,,,847.2,33,stop
+31,I want to lodge a consumer reclamation against your business,complaint,200,MISS,,0.8353,,,,1482.3,62,stop
+32,I want help to modify my account,edit_account,200,MISS,,0.8193,,,,778.7,29,stop
+33,what do I need to do to buy sxome products?,place_order,200,MISS,,0.6688,,,,968.8,37,stop
+34,I don't know what I have to do to talk to an assistant,contact_human_agent,200,MISS,,0.7770,,,,1568.5,66,stop
+35,I am waiting for a compensation of $262 dollars,track_refund,200,MISS,,0.7263,,,,1179.4,47,stop
+36,I need assistance cancelling order 94015,cancel_order,200,BYPASS,identifier,,,,,918.9,35,stop
+37,help me to change to the goddamn basic account,switch_account,200,MISS,,0.8417,,,,398.4,13,stop
+38,"I want to see the damn status of my reimbursement, help me",track_refund,200,MISS,,0.7574,,,,996.8,40,stop
+39,where can I check your payment modalities?,check_payment_methods,200,MISS,,0.8056,,,,790.3,31,stop
+40,want help submitting my feedback about your services,review,200,MISS,,0.8712,0.0008,,,1523.4,40,stop
+41,I need assistance seeing how soon can I expect my parcel,delivery_period,200,MISS,,0.8690,,,,1327.4,56,stop
+42,I have got to delete a standard account,delete_account,200,MISS,,0.8178,,,,1425.9,60,stop
+43,"I can't understand you, I need to speak with a live agent",contact_human_agent,200,MISS,,0.7275,,,,593.7,21,stop
+44,want help checking the allowed payment methods,check_payment_methods,200,MISS,,0.8436,,,,1637.6,70,stop
+45,I have to file a customer reclamation against your business,complaint,200,HIT-VERIFIED,,0.8935,0.9731,I want to lodge a consumer reclamation against your business,complaint,73.4,62,stop
+46,assistance seeing the ETA of order ORD-91851,track_order,200,BYPASS,identifier,,,,,992.5,40,stop
+47,where can i get information about a premium account removal,delete_account,200,MISS,,0.7942,,,,816.5,33,stop
+48,withrdawal penalty,check_cancellation_fee,200,MISS,,0.6888,,,,367.6,13,stop
+49,see cancellation charge,check_cancellation_fee,200,MISS,,0.7124,,,,757.7,31,stop
+50,"I need to see the delivery methods, how to do it?",delivery_options,200,MISS,,0.7865,,,,980.2,40,stop
+51,i try to check the early exit penalties,check_cancellation_fee,200,HIT-VERIFIED,,0.9114,0.9723,see the early exit penalties,check_cancellation_fee,56.6,37,stop
+52,idont use my premium account need assistance to close it,delete_account,200,MISS,,0.8125,,,,1702.0,73,stop
+53,information about the cancellation of a pro account,delete_account,200,MISS,,0.7940,,,,1810.5,77,stop
+54,I need help buying several of your article,place_order,200,HIT-VERIFIED,,0.9673,0.9916,assistance buying some of your article,place_order,58.2,45,stop
+55,I want assistance calling customer support,contact_customer_service,200,HIT-VERIFIED,,0.9164,0.9651,what do I need to do to call customer assistance?,contact_customer_service,39.0,55,stop
+56,"I have to check the status of my rebate, I need help",track_refund,200,MISS,,0.8342,,,,875.3,34,stop
+57,cqn i swap several items of purchase ORD-15958,change_order,200,BYPASS,identifier,,,,,2289.3,99,stop
+58,i dont know what to do to change to the standard account,switch_account,200,HIT-VERIFIED,,0.8894,0.9888,help me to change to the goddamn basic account,switch_account,56.8,13,stop
+59,I don't know how I can download my invoice #37777,get_invoice,200,BYPASS,identifier,,,,,1187.1,49,stop
+60,help me canceling the newsletter subscription,newsletter_subscription,200,MISS,,0.8921,0.0252,,,1115.2,45,stop
+61,need to look for invoice #37777,check_invoice,200,BYPASS,identifier,,,,,996.0,41,stop
+62,I need assistance to check what shipment options are there,delivery_options,200,MISS,,0.7959,,,,862.7,35,stop
+63,help with a fucking address change,change_shipping_address,200,MISS,,0.8626,,,,972.9,40,stop
+64,can you help me notifying of an issue with payment?,payment_issue,200,HIT-VERIFIED,,0.9220,0.9493,how do I inform of a trouble with payments?,payment_issue,74.2,51,stop
+65,I don't know how I can speak with an operator,contact_human_agent,200,MISS,,0.8247,,,,1069.5,44,stop
+66,i habe a problem with my pin retrieval,recover_password,200,MISS,,0.6684,,,,967.4,39,stop
+67,I'm trying to recover the pwd of my use,recover_password,200,MISS,,0.6968,,,,709.8,28,stop
+68,delete freemium account,delete_account,200,MISS,,0.7798,,,,2088.2,89,stop
+69,I need assistance to shop a product,place_order,200,MISS,,0.7806,,,,808.4,33,stop
+70,"I have got to see your money back policy, help me",check_refund_policy,200,MISS,,0.7747,,,,374.8,13,stop
+71,wanmna enter the delivery address,set_up_shipping_address,200,MISS,,0.7631,,,,2485.3,108,stop
+72,i want  information about changing the address,change_shipping_address,200,MISS,,0.8911,0.0065,,,968.2,38,stop
+73,modify order ORD-37631,change_order,200,BYPASS,identifier,,,,,638.9,26,stop
+74,I do not know how to report signup issues,registration_problems,200,MISS,,0.8943,0.0871,,,2592.2,108,stop
+75,assistance filing a claim against your organization,complaint,200,MISS,,0.8072,,,,2066.0,89,stop
+76,can ya show me the eta of order 91016,track_order,200,BYPASS,identifier,,,,,367.6,13,stop
+77,what do i need to do to speak with an assistant,contact_human_agent,200,HIT-VERIFIED,,0.9219,0.9570,I don't know what I have to do to talk to an assistant,contact_human_agent,75.1,66,stop
+78,have a problem with a shpiping address modification,change_shipping_address,200,MISS,,0.8017,,,,1211.7,52,stop
+79,what do I need to do to make a consumer complaint?,complaint,200,MISS,,0.7993,,,,2765.9,122,stop
+80,how can I check the withdrawal penalty?,check_cancellation_fee,200,MISS,,0.8170,,,,1464.4,62,stop
+81,od ya deliver to Australia,delivery_options,200,MISS,,0.7502,,,,586.3,22,stop
+82,contacting live agent,contact_human_agent,200,MISS,,0.8002,,,,953.1,39,stop
+83,changing details on business account,edit_account,200,MISS,,0.8819,0.0175,,,847.7,33,stop
+84,"I forgot my account password, how t reset it?",recover_password,200,MISS,,0.6968,,,,2281.2,97,stop
+85,will you show me what shipping methods are available?,delivery_options,200,MISS,,0.8198,,,,684.1,27,stop
+86,where can I list your accepted payment options?,check_payment_methods,200,MISS,,0.8370,,,,590.5,23,stop
+87,could you help me check what shipment options I have?,delivery_options,200,HIT-VERIFIED,,0.9742,0.9610,I need assistance to check what shipment options are there,delivery_options,61.6,35,stop
+88,I need help to close my premium account,delete_account,200,HIT-VERIFIED,,0.9593,0.9954,idont use my premium account need assistance to close it,delete_account,40.8,73,stop
+89,check in which situations can I ask for refunds,check_refund_policy,200,MISS,,0.7758,,,,2708.8,119,stop
+90,can you help me leave an opinion foor a product?,review,200,MISS,,0.7598,,,,703.1,28,stop
+91,need to see at what time i can contact customer service,contact_customer_service,200,MISS,,0.8156,,,,1153.8,48,stop
+92,i cnnot set the shipping address up,set_up_shipping_address,200,MISS,,0.8820,0.0512,,,1094.3,44,stop
+93,is there a section to leave a bloody opinion about a service,review,200,MISS,,0.7693,,,,2388.3,103,stop
+94,I want assistance informing of issues with sign-up,registration_problems,200,MISS,,0.9274,0.8203,,,1072.8,43,stop
+95,I try to change the delivery address,change_shipping_address,200,MISS,,0.9439,0.1173,,,701.3,27,stop
+96,assistance to retrieve the password of my user account,recover_password,200,MISS,,0.7992,,,,1608.2,66,stop
+97,need to reset the pin of my profile,recover_password,200,MISS,,0.7811,,,,2222.8,98,stop
+98,I need assistance seeing the available payment options,check_payment_methods,200,MISS,,0.8903,0.0025,,,1046.4,41,stop
+99,information about receiving ur company newsletter,newsletter_subscription,200,MISS,,0.8311,,,,1173.3,48,stop

@@ -1,0 +1,21 @@
+i,text,intent,status,x_cache,bypass_reason,similarity,verifier,matched_prompt,matched_intent,latency_ms,completion_tokens,finish_reason
+0,want assistance notifying of issues with a registration,registration_problems,200,,,,,,,909.2,37,stop
+1,i want assistance checking the termination penalties,check_cancellation_fee,200,,,,,,,347.7,13,stop
+2,i need assistance to cancel order 31229,cancel_order,200,,,,,,,2162.2,93,stop
+3,i have to use the business account will ya help me,switch_account,200,,,,,,,341.2,13,stop
+4,what do i have to do to speak with somebody,contact_human_agent,200,,,,,,,1089.9,47,stop
+5,what do I need to do to call customer assistance?,contact_customer_service,200,,,,,,,1263.9,55,stop
+6,I have to file a customer claim,complaint,200,,,,,,,1736.3,77,stop
+7,"I have  to locate my bill #00108, help me",check_invoice,200,,,,,,,367.6,13,stop
+8,i dont know what to do to change to the business account,switch_account,200,,,,,,,1535.5,66,stop
+9,I cannot find the early exit charge,check_cancellation_fee,200,,,,,,,519.0,21,stop
+10,how to submit my feedback about your company?,review,200,,,,,,,1257.9,53,stop
+11,is it possible to switch to the premium account,switch_account,200,,,,,,,629.7,26,stop
+12,I want to know more about the subscription to the newsletter,newsletter_subscription,200,,,,,,,1168.2,50,stop
+13,want assistance to change my delivery address,change_shipping_address,200,,,,,,,683.4,29,stop
+14,assistance buying some of your article,place_order,200,,,,,,,1044.4,45,stop
+15,i have to see how soon can i expect the shipmrnt i need help,delivery_period,200,,,,,,,987.1,42,stop
+16,I want to switch an article of purchase ORD-35729,change_order,200,,,,,,,858.8,36,stop
+17,I have problems with cancelling purchase ORD-91922,cancel_order,200,,,,,,,631.8,26,stop
+18,see the early exit penalties,check_cancellation_fee,200,,,,,,,835.8,37,stop
+19,help lodging a consumer claim,complaint,200,,,,,,,2179.7,94,stop
