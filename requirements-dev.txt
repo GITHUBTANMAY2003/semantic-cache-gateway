@@ -3,3 +3,5 @@ jupyter
 pytest
 pytest-asyncio
 respx
+datasets
+matplotlib

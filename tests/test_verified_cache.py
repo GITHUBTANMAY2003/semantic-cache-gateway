@@ -12,7 +12,7 @@ Q = "How do I reset my password?"
 G = "what are the steps to reset my password"  # grey zone: 0.92
 L = "how do I delete my account"  # below tau_low: 0.80
 H = "password reset steps"  # above tau_high: 0.99
-E = "how can I recover my password"  # exactly tau_low: 0.85
+E = "how can I recover my password"  # exactly tau_low (read from settings in the embedder fixture)
 
 RESPONSE = {
     "id": "chatcmpl-1",
@@ -42,8 +42,10 @@ def store():
 
 
 @pytest.fixture
-def embedder():
-    return FakeEmbedder({Q: BASE, G: vector_at(0.92), L: vector_at(0.80), H: vector_at(0.99), E: vector_at(0.85)})
+def embedder(settings):
+    return FakeEmbedder(
+        {Q: BASE, G: vector_at(0.92), L: vector_at(0.80), H: vector_at(0.99), E: vector_at(settings.tau_low)}
+    )
 
 
 @pytest.fixture

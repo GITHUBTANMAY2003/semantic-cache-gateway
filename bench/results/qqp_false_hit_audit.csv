@@ -1,0 +1,101 @@
+row_id,a,b,sim,verifier,really_different
+153,μTorrent: What motivates people to upload torrents?,How do people benefit from uploading torrents?,0.8883376121520996,0.8721206188201904,1
+229,What is the advantage of embedded system over microprocessors?,What is the advantage of microprocessors over embedded systems?,0.9918515682220459,0.23414170742034912,1
+255,"Snapchat deleted my recent memories, how do I get them back?",How do I retrieve deleted Snapchat messages?,0.8665013909339905,0.9879302978515625,1
+271,Which hair colour is this?,What hair colour is this?,0.9888663291931152,0.0005927300080657005,0
+279,What would the world be like if it were ruled by a single person/nation?,What would the world be like if were finally united as one nation?,0.8334859609603882,0.9194291830062866,1
+308,How do I hide my friend list on Facebook?,How do I hide all of my friends' posts on facebook?,0.8891932964324951,0.8160415887832642,1
+434,Dreaming about someone you've never met?,How can we dream about someone we never met?,0.9177578687667847,0.6602020859718323,0
+438,Is management a science or an arts?,How is management both an art and a science?,0.9394137859344482,0.8626805543899536,0
+464,What are the best ways to install antivirus in my computer or laptop?,How can I install an antivirus software in my laptop?,0.924686074256897,0.9428501725196838,0
+471,My axis debit card got block after some wrong pin attempts. How can I unblock it?,My standard charted Debit card has got blocked after some wrong pin attempts. How can I unblock it?,0.910089373588562,0.5285376310348511,1
+472,Who do you want to be president and why?,Who do you want as president of the U.S.? Why?,0.9223521947860718,0.9943962097167969,1
+609,"""Are """"objects in the mirror really closer than they appear"""" in any vehicle?""","""Why do car mirrors state that """"objects in mirror are closer than they appear""""?""",0.9337202906608582,0.9544952511787415,0
+613,Which is the best institute for Hadoop and gives placements in Bangalore?,Which is the best Institute for Hadoop and which gives good placements in Bangalore?,0.9965367913246155,0.9855603575706482,0
+706,Will we ever truly explain the results of the double slit experiment?,Could someone explain the double slit experiment?,0.8931034803390503,0.5003404021263123,1
+834,What is San Francisco and where is it found?,Where is San Francisco?,0.9246496558189392,0.9092484712600708,0
+863,How is your day going?,How did your day go?,0.9350875616073608,0.9878144264221191,0
+875,Should psychiatry be reformed?,Can psychiatry be reformed much?,0.9445711374282837,0.6475207209587097,0
+900,How do I start learning HTML?,What is the best way to learn HTML?,0.9383883476257324,0.8271341323852539,0
+1021,If a guy says you look hot what does it mean?,What does it mean when a guy says you're looking sexy?,0.8906698226928711,0.9544782638549805,0
+1044,How can we convert sound to electricity?,Is there a way to convert sound into electricity?,0.9811927080154419,0.9822040796279907,0
+1093,How can I find answers to my queries?,How do I find more questions to answer?,0.8188984394073486,0.7399076223373413,1
+1134,How do I teach a puppy to chew its own toy and not people's clothes?,How do I teach my puppy not to chew on things it isn’t supposed to?,0.8955503106117249,0.9295444488525391,0
+1155,Are we expecting another financial crisis anytime soon like that of 2008?,Are we facing another financial crisis in 2016?,0.8500854969024658,0.6853107213973999,1
+1166,Where can I find a good hacker?,How can I find a true hacker?,0.9078882932662964,0.8904151916503906,0
+1446,Which is the best book to prepare for GMAT?,What are the best books to prepare for the GMAT 2017?,0.938663899898529,0.681277334690094,0
+1454,What are good books on graphic design for beginners?,What is the best book/resource through which a complete beginner can learn graphic design?,0.9131395816802979,0.9291629791259766,0
+1519,Is there any way to transfer iPhone notes to a computer without iTunes?,What's the best way for transferring pictures on an iPhone to your computer without using iTunes?,0.8600170612335205,0.9788395762443542,1
+1549,Can the Supreme Court of India order the Union Government to dismiss the Karnataka Government for breaching its orders on Cauvery water release to TN?,What should the Supreme Court do if Karnataka fails to abide by its orders on Cauvery water release to TN?,0.895369291305542,0.7115345597267151,1
+1605,What are the best Facebook groups for learning about and discussing EU startups?,Which are the best Facebook group for European startups?,0.9309791922569275,0.6002389192581177,0
+1665,What are some ways of cheering yourself up?,How can one cheer others up?,0.8775326013565063,0.8720313906669617,1
+1671,Which is the list efficient way to learn how to program?,What is the most efficient  way to learn how to program?,0.9141944050788879,0.9812225699424744,0
+1769,"""What do you believe it will take to truly """"make America great again""""?""",What does 'make America great again' even mean?,0.8231370449066162,0.9204449653625488,1
+1811,What would happen if we discovered that aliens had visited us in the past and influenced our development?,"If aliens really had visited Earth in the ancient past, what sort of evidence would we expect there to be?",0.8004375696182251,0.5787350535392761,1
+1834,What's the best place for the holidays?,Which is the best place for holidays?,0.9814961552619934,0.9960448145866394,0
+1853,Why woman prefer big dick?,Are pretty women prefer big dicks?,0.8849449157714844,0.9329153895378113,0
+1855,Have you ever experienced anything supernatural or paranormal?,Has anyone experienced anything supernatural?,0.9601486921310425,0.9106643199920654,0
+1873,"Who has more magical abilities, Dumbledore or Voldemort?","Harry Potter (creative franchise): Who is a more powerful wizard, Dumbledore or Voldemort? Why?",0.9167622327804565,0.9923467636108398,0
+1892,What are the biggest challenges Google faces as a company?,What are Google's biggest challenges?,0.9319915771484375,0.9707977771759033,0
+1902,What is an air turbulence?,What is turbulence?,0.8810274004936218,0.6118411421775818,1
+1906,Why do people hate the live action Transformers movies?,Why do people hate the transformers movies?,0.9517327547073364,0.9955633878707886,0
+1980,"In this WordPress era, why people still study coding instead of using it?","In this WordPress era, why do people still study coding instead of just using it?",0.993793249130249,0.9755533933639526,0
+2005,I have forgotten my Facebook password and email password also?,How do I delete my Facebook when I forget my email and Facebook password?,0.8570588827133179,0.8737157583236694,1
+2061,How do I recover my AOL email password?,How do I recover/reset my AOL email password?,0.9875502586364746,0.9087820649147034,0
+2069,What are some reviews of the Galaxy Note 3?,How is the Galaxy Note 3?,0.9416123628616333,0.9391183257102966,0
+2098,Digital Cameras: What are the things that I should consider before buying a DSLR?,I am planning to buy a DSLR camera. Which are the specifications I need to check before buying one?,0.8810305595397949,0.8232049345970154,0
+2231,Can one overcome depression?,How do I overcome depression?,0.9071589708328247,0.9580689072608948,0
+2239,"When do we use na, da and do in Portuguese?","When do you use do, da and de in Portuguese?",0.9162190556526184,0.8130046725273132,1
+2535,Is there a way to force happiness when you're depressed?,How do you hold on to happiness when you are depressed?,0.8683072328567505,0.9370657801628113,0
+2566,What is difference between a muscle car and sports car?,"What makes a muscle car, a muscle car, and not a sports/super car?",0.8456959128379822,0.8562519550323486,0
+2601,How do you improve reading comprehension for the GRE? What books should I read for it?,How do I improve my reading comprehension in the GRE?,0.9539212584495544,0.9671028852462769,1
+2621,How do you set personal career goals?,How do I set a personal goal in life?,0.9203954935073853,0.624016284942627,1
+2640,What are some logic building techniques for a beginner developer?,How do I improve logic building skills in a Programming language?,0.8700585961341858,0.8725431561470032,0
+2673,What is the average weight for a 14-year-old boy?,What's the average weight for a 14 year old?,0.9533031582832336,0.5628938674926758,1
+2721,Why is the Quora bot so stupid?,Why is Quora a stupid site?,0.8675525784492493,0.9738986492156982,1
+2774,What is a parallel circuit?,What is meant by a parallel circuit? What are some examples?,0.9422301054000854,0.9941377639770508,0
+2791,Is Mcom worth doing from SRCC?,Is an MCom worth doing from SRCC?,0.9928061962127686,0.9861690998077393,0
+2796,Why are some people egocentric and not considerate of others?,Why are some people egocentric?,0.9291795492172241,0.8346748948097229,0
+2850,Is it weird that I don't feel a need to be in a relationship?,Is it weird that I don't desire to be in a relationship?,0.9315365552902222,0.9843011498451233,0
+2965,What should you learn to become a cloud engineer?,How do I become a cloud engineer?,0.9470499753952026,0.7690401673316956,0
+2988,How can I overcome porn addiction?,How can we tackle porn addiction?,0.9297866225242615,0.9974666833877563,0
+3010,What is the difference between DDR3 RAM & DDR4 RAM?,What is the difference between DDR3 and DDR4 RAM? Which one is the best?,0.9606009721755981,0.9887610077857971,0
+3166,How do you stick to your schedule?,What is the best way to stick with your schedule?,0.9608539342880249,0.9625547528266907,0
+3197,Who has been the most important person in your life and why?,Meaningful Moments: Who introduced you to the most important person in your life?,0.837419867515564,0.9463722109794617,1
+3217,What is the main difference between American and British English language?,What are some subtle differences between US English and UK English?,0.8602448105812073,0.9794617295265198,0
+3370,How should I learn coding?,How do I learn to like coding?,0.9117307066917419,0.7944424748420715,1
+3423,What should I do to reduce hair loss?,What can we do to minimize our hair loss?,0.9137760400772095,0.9973203539848328,0
+3424,Are video game consoles going to soon die out?,Is console gaming dying?,0.8924007415771484,0.972423791885376,0
+3441,How should I proceed with my life?,How should I proceed in life?,0.9639182686805725,0.9744619727134705,0
+3467,How can I learn coding?,What are some of the best ways to learn programming?,0.8374599814414978,0.8915045857429504,0
+3497,Why is black soil is also called cotton soil?,What are the properties of black cotton soil?,0.8124021291732788,0.5840383768081665,1
+3592,How does it feel when you love someone?,How does it feel when you're seriously in love?,0.8426474928855896,0.9860920310020447,0
+3607,How do I stop wasting my time?,How do I stop wasting my time? Could that be possible?,0.9648946523666382,0.9911293983459473,0
+3623,What can we do for hair loss?,What is the best treatment for hair loss?,0.8664886951446533,0.9890550374984741,0
+3800,How significant are the effects of climate change?,What are the most possible consequences of global warming?,0.7737954258918762,0.9713870286941528,1
+3873,Was Woodrow Wilson a good or bad president? Why?,How was Woodrow Wilson a better president than George Washington?,0.8010334372520447,0.8363555073738098,1
+3920,What is time travel theory?,What are some theories of time travel?,0.8970828056335449,0.9278251528739929,0
+3967,Why is Reddit better than Quora?,"Technically speaking, what makes Quora better than Reddit?",0.9478666186332703,0.8714451789855957,1
+4049,How can I clone a cell phone? Which technique is best?,Is it possible to clone a cell phone? Is it difficult?,0.9210175275802612,0.838786244392395,1
+4096,Is CPEC deficient in any respect? Give a list of arguments.,Is CPEC deficient in any respect? Give a list of arguments. Pakistani writers views,0.899032473564148,0.9765992760658264,0
+4107,How do I get over being depressed?,How do I get over being depressed myself?,0.9608891010284424,0.6394422650337219,0
+4126,Is there a good online course for operating systems being offered?,What are some good Operating Systems courses available on the interweb?,0.9154455065727234,0.899149477481842,0
+4142,What is eBIZZ?,What is ebiz.com?,0.8279554843902588,0.645723283290863,1
+4197,How can I study quickly?,How can I study quickly and effectively?,0.9630940556526184,0.9945552349090576,0
+4239,What are the condition for refraction of light?,What are the conditions for refraction of light?,0.9720039963722229,0.9888198971748352,0
+4256,What are the black hat SEO techniques and tools?,What are the Black Hat SEO techniques?,0.9726454019546509,0.8568404912948608,1
+4259,Why is it better to be circumcised?,Is it better to be circumcised or uncircumcised?,0.911081850528717,0.7871304154396057,1
+4268,Where can I get affordable conveyancing solution in Sydney?,Where can I get very affordable conveyancing solutions across the Sydney?,0.9815681576728821,0.955290675163269,0
+4293,Will Hillary Clinton run for president again?,Will Hillary Clinton run for president in 2016?,0.8655766248703003,0.9464426636695862,1
+4369,Is 16 too late to get better at programming/CS?,Is it too late for me as 25 years old to go to part-time university program CS course?,0.8180381655693054,0.9384074211120605,1
+4442,Is there is any way to sell my photography online?,What are great ways to sell my photography online?,0.9524192810058594,0.9737213253974915,0
+4521,How can I lose 20 kilos in two months?,How can yo lose 20 pounds in a 2 month period?,0.9115999937057495,0.9952765703201294,1
+4560,What is the worst question or answer ever posted on Quora?,Which is the best answer given on Quora for the worst question ever asked?,0.9082173705101013,0.9244508147239685,1
+4695,"Is it true that the Jews are responsible for the slave trade in the Americas, not the whites?",Is it true that Jewish people played a major role in the international slave trade since antiquity?,0.8114030361175537,0.9053046107292175,1
+4714,Who is the most badass CEO?,Who is/was most badass CEO ever?,0.9676424860954285,0.9958181977272034,0
+4728,How did you discover your true self?,How do I find my true self?,0.9077667593955994,0.7571924328804016,0
+4745,How should I look confident?,How can I be and look confident?,0.9564088582992554,0.9620311856269836,0
+4876,How do you live life on the edge?,How do I live life on the edge?,0.9803170561790466,0.9025892019271851,0
+4885,What do you think if London become an independent country?,Could London survive as an independent city state?,0.8883301615715027,0.9780579209327698,0
+4903,How do I start as a motivator?,What are good ways to start motivated in the day?,0.738492488861084,0.9032467603683472,1
+4924,What is 1g 2g 3g and 4g?,What do 3G and 4G mean?,0.8959686756134033,0.7288727164268494,1

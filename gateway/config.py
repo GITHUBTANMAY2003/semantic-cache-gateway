@@ -17,10 +17,12 @@ class Settings(BaseSettings):
     cache_ttl_seconds: int = 86400
     # Similarity at or above this is a direct hit (the founder's 98%).
     tau_high: float = 0.98
-    # Start of the grey zone [tau_low, tau_high), where the verifier decides; tuned in Task 10.
-    tau_low: float = 0.85
-    # Verifier probability needed for a grey-zone hit; tuned in Task 10.
-    p_verify: float = 0.8
+    # Start of the grey zone [tau_low, tau_high), where the verifier decides; chosen in the
+    # threshold study (see bench/results/threshold_summary.md).
+    tau_low: float = 0.87
+    # Verifier probability needed for a grey-zone hit; chosen in the threshold study
+    # (see bench/results/threshold_summary.md).
+    p_verify: float = 0.9
     # False = "pure tau_high" mode (no grey zone), used in the benchmark.
     verifier_enabled: bool = True
     verifier_model: str = "cross-encoder/quora-distilroberta-base"

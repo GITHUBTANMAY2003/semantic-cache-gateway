@@ -131,9 +131,11 @@ $$\text{sim}(A,B)=\frac{A\cdot B}{\lVert A\rVert\,\lVert B\rVert}=A\cdot B\qquad
 Redis returns cosine distance $d=1-\text{sim}$; the gateway converts.
 
 - $\tau_{high}=0.98$ by default (the founder's number) → direct hit.
-- $\tau_{low}=0.85$ to start, replaced by the tuned value from §6.1 → grey zone below $\tau_{high}$.
+- $\tau_{low}=0.87$ (tuned in §6.1) → grey zone below $\tau_{high}$.
 - Verifier: `cross-encoder/quora-distilroberta-base` scores (new prompt, cached prompt);
-  hit if score ≥ $p_{verify}$ (default 0.8, tuned in §6.1). Can be turned off ("pure 0.98" mode).
+  hit if score ≥ $p_{verify}$ (default 0.9, tuned in §6.1). Can be turned off ("pure 0.98" mode).
+- Both were chosen in the threshold study as the verified setting with the highest recall whose
+  corrected false-hit rate stays at most 2% (see bench/results/threshold_summary.md).
 
 ### 5.5 Storage (Redis Stack)
 

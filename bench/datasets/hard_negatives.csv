@@ -1,0 +1,146 @@
+a,b,label,category
+How do I reset my password?,How do I reset my username?,0,word_swap
+How do I cancel my order?,How do I cancel my subscription?,0,word_swap
+How do I change my email address?,How do I change my phone number?,0,word_swap
+How do I update my billing address?,How do I update my shipping address?,0,word_swap
+How do I delete my account?,How do I delete my saved card?,0,word_swap
+Is there a fee for express delivery?,Is there a fee for international delivery?,0,word_swap
+How long does a refund take to reach my credit card?,How long does a refund take to reach my bank account?,0,word_swap
+Can I pause my subscription?,Can I pause my delivery?,0,word_swap
+How do I add a gift message to my order?,How do I add gift wrapping to my order?,0,word_swap
+Why was my card declined?,Why was my refund declined?,0,word_swap
+How do I unsubscribe from marketing emails?,How do I unsubscribe from text messages?,0,word_swap
+Can I pay with PayPal?,Can I pay with Apple Pay?,0,word_swap
+Do you ship to Canada?,Do you ship to Mexico?,0,word_swap
+What is your return policy for electronics?,What is your return policy for clothing?,0,word_swap
+How do I verify my email address?,How do I verify my identity?,0,word_swap
+How do I check my gift card balance?,How do I check my store credit balance?,0,word_swap
+Can I get a refund on shipping fees?,Can I get a refund on service fees?,0,word_swap
+How do I turn on two-factor authentication?,How do I turn on order notifications?,0,word_swap
+Why is my account locked?,Why is my order on hold?,0,word_swap
+How do I change my plan to annual billing?,How do I change my plan to monthly billing?,0,word_swap
+How do I cancel my order?,How do I track my order?,0,action_swap
+How do I add a new card?,How do I remove a saved card?,0,action_swap
+How do I upgrade my plan?,How do I downgrade my plan?,0,action_swap
+How do I return an item?,How do I exchange an item?,0,action_swap
+How do I change my delivery address?,How do I confirm my delivery address?,0,action_swap
+How do I open a dispute for a payment?,How do I cancel a dispute for a payment?,0,action_swap
+Can I pause my subscription?,Can I cancel my subscription?,0,action_swap
+How do I reorder something I bought before?,How do I review something I bought before?,0,action_swap
+How do I download my invoice?,How do I correct a mistake on my invoice?,0,action_swap
+How do I log out of all devices?,How do I log in on a new device?,0,action_swap
+How do I share my wishlist?,How do I delete my wishlist?,0,action_swap
+How do I renew my membership?,How do I transfer my membership?,0,action_swap
+How do I reschedule my delivery?,How do I speed up my delivery?,0,action_swap
+Can I edit my order after placing it?,Can I split my order after placing it?,0,action_swap
+How do I set up autopay?,How do I turn off autopay?,0,action_swap
+How do I report a missing package?,How do I insure a package?,0,action_swap
+How do I freeze my card?,How do I replace my card?,0,action_swap
+How do I merge two accounts?,How do I separate two accounts?,0,action_swap
+How do I export my order history?,How do I clear my order history?,0,action_swap
+How do I claim a warranty?,How do I extend a warranty?,0,action_swap
+How do I log in to my account?,I can't log in to my account,0,negation
+Did my payment go through?,Why didn't my payment go through?,0,negation
+Has my order arrived?,My order hasn't arrived,0,negation
+Why was I charged?,Why wasn't I charged?,0,negation
+Do you send a confirmation email?,I didn't receive a confirmation email,0,negation
+Is my subscription active?,Why is my subscription not active?,0,negation
+Has my refund been processed?,My refund has not been processed,0,negation
+How often does the tracking page update?,The tracking page is not updating,0,negation
+How do I get order updates by text?,I don't want to receive order updates by text,0,negation
+How do I apply a discount at checkout?,My discount was not applied at checkout,0,negation
+Is this item in stock?,Why is this item out of stock?,0,negation
+Which cards do you accept?,My card was not accepted,0,negation
+How do I change my security answer?,I forgot my security answer,0,negation
+Does the app work on my phone?,The app doesn't work on my phone,0,negation
+How do I add items to my cart?,I'm unable to add items to my cart,0,negation
+How do I use my password reset link?,My password reset link didn't work,0,negation
+Where will the courier leave my package?,The package was not left at my door,0,negation
+Will my refund arrive within 3 days?,Will my refund arrive within 30 days?,0,numbers_dates
+Can I return an item after 14 days?,Can I return an item after 90 days?,0,numbers_dates
+Do you offer free shipping on orders over $50?,Do you offer free shipping on orders over $100?,0,numbers_dates
+Can I order 2 of the same item?,Can I order 20 of the same item?,0,numbers_dates
+Is the monthly plan $10?,Is the monthly plan $15?,0,numbers_dates
+My order is 1 day late,My order is 2 weeks late,0,numbers_dates
+Can I schedule delivery for Saturday?,Can I schedule delivery for Sunday?,0,numbers_dates
+Does the 10% discount stack with other offers?,Does the 50% discount stack with other offers?,0,numbers_dates
+Can I add 1 more user to my plan?,Can I add 10 more users to my plan?,0,numbers_dates
+Is there a fee for paying in 3 instalments?,Is there a fee for paying in 12 instalments?,0,numbers_dates
+Can I cancel within 24 hours of ordering?,Can I cancel within 7 days of ordering?,0,numbers_dates
+Is next-day delivery available?,Is same-day delivery available?,0,numbers_dates
+Can I get a refund for an order from last week?,Can I get a refund for an order from last year?,0,numbers_dates
+My package has been in transit for 2 days,My package has been in transit for 2 weeks,0,numbers_dates
+Does the free trial last 7 days?,Does the free trial last 30 days?,0,numbers_dates
+Can I buy 5 gift cards at once?,Can I buy 50 gift cards at once?,0,numbers_dates
+Will my card be charged on the 1st of the month?,Will my card be charged on the 15th of the month?,0,numbers_dates
+Is the warranty 1 year?,Is the warranty 2 years?,0,numbers_dates
+How do I send money to a friend?,How do I receive money from a friend?,0,direction_role
+How do I transfer my balance to my bank?,How do I transfer money from my bank to my balance?,0,direction_role
+How do I gift a subscription to someone?,How do I redeem a subscription someone gifted me?,0,direction_role
+How do I invite someone to my account?,How do I accept an invite to someone else's account?,0,direction_role
+How does the seller ship my item?,How do I ship an item as a seller?,0,direction_role
+How do I refund a customer?,How do I get a refund as a customer?,0,direction_role
+How do I add a user to my team plan?,How do I join someone else's team plan?,0,direction_role
+How do I share my order tracking with someone?,How do I see tracking that someone shared with me?,0,direction_role
+How do I return an item I bought?,How do I accept a return for an item I sold?,0,direction_role
+How do I pay a seller?,How do I get paid as a seller?,0,direction_role
+How do I refer a friend?,How do I use a referral link from a friend?,0,direction_role
+How do I give someone access to my account?,How do I request access to someone else's account?,0,direction_role
+How do I convert dollars to euros in my wallet?,How do I convert euros to dollars in my wallet?,0,direction_role
+How do I move my subscription from my old account to my new one?,How do I move my subscription from my new account back to my old one?,0,direction_role
+How do I send a gift card?,How do I use a gift card I received?,0,direction_role
+How do I message the seller?,How do I reply to a buyer's message?,0,direction_role
+How do I add my partner as an authorised user on my card?,How do I get added as an authorised user on my partner's card?,0,direction_role
+How do I split a bill with friends?,How do I pay back a friend who split a bill with me?,0,direction_role
+How do I transfer my points to another member?,How do I receive points from another member?,0,direction_role
+How do I ship a return to you?,How will you ship a replacement to me?,0,direction_role
+How do I change the delivery address for this order?,How do I change my default delivery address?,0,scope
+How do I cancel one item in my order?,How do I cancel my whole order?,0,scope
+How do I delete one saved card?,How do I delete all my saved cards?,0,scope
+Can I get a refund for one item?,Can I get a refund for the entire order?,0,scope
+How do I turn off notifications for this order?,How do I turn off all notifications?,0,scope
+How do I change the payment method for this order?,How do I change my default payment method?,0,scope
+How do I log out of this device?,How do I log out of all devices?,0,scope
+How do I skip the next delivery of my subscription?,How do I cancel my subscription?,0,action_swap
+How do I remove one item from my cart?,How do I empty my cart?,0,scope
+How do I update the email on this invoice?,How do I update the email on my account?,0,scope
+Can I change the delivery date for one package?,Can I change the delivery date for all my packages?,0,scope
+How do I delete one of my reviews?,How do I delete all of my reviews?,0,scope
+How do I hide one order from my history?,How do I hide my entire order history?,0,scope
+How do I apply a discount to one item?,How do I apply a discount to my whole cart?,0,scope
+How do I change my address for my next order only?,How do I change my address permanently?,0,scope
+How do I stop one recurring payment?,How do I stop all recurring payments?,0,scope
+How do I unsubscribe from this newsletter?,How do I unsubscribe from all emails?,0,scope
+How do I change the plan for one user on my team?,How do I change the plan for my whole team?,0,scope
+How do I return one item from a bundle?,How do I return the whole bundle?,0,scope
+How do I download the invoice for this order?,How do I download the invoices for all my orders?,0,scope
+How do I reset my password?,"I forgot my password, how can I change it?",1,paraphrase
+How do I cancel my order?,I want to cancel an order I placed,1,paraphrase
+Where is my package?,How can I track my delivery?,1,paraphrase
+How long do refunds take?,When will I get my money back after a refund?,1,paraphrase
+How do I change my delivery address?,Can I update my delivery address?,1,paraphrase
+How do I cancel my subscription?,I want to stop my subscription,1,paraphrase
+How do I contact customer support?,How can I reach your support team?,1,paraphrase
+Do you ship internationally?,Can you deliver to other countries?,1,paraphrase
+How do I update my credit card?,How can I change the card on my account?,1,paraphrase
+Why was my card declined?,"My card got declined, why?",1,paraphrase
+How do I delete my account?,I want to close my account permanently,1,paraphrase
+Can I return an item?,Is it possible to send something back?,1,paraphrase
+How do I apply a promo code?,Where do I enter a discount code?,1,paraphrase
+How do I change my email address?,Can I update the email on my account?,1,paraphrase
+What payment methods do you accept?,Which ways can I pay?,1,paraphrase
+How do I turn off email notifications?,How do I stop getting emails from you?,1,paraphrase
+How do I upgrade my plan?,Can I move to a higher plan?,1,paraphrase
+Is there a fee for returns?,Do I have to pay to return something?,1,paraphrase
+How do I download my invoice?,Where can I get a copy of my invoice?,1,paraphrase
+How do I log out of my account?,How do I sign out?,1,paraphrase
+My package arrived damaged,The item I received was broken when it arrived,1,paraphrase
+How do I pause my subscription?,Can I put my subscription on hold?,1,paraphrase
+How do I change my username?,Can I pick a new username?,1,paraphrase
+How do I add a second address?,Can I save another address to my account?,1,paraphrase
+How do I check my order status?,Where can I see the status of my order?,1,paraphrase
+Do you offer gift wrapping?,Can you wrap my order as a gift?,1,paraphrase
+How do I set up two-factor authentication?,How do I turn on 2FA?,1,paraphrase
+How do I get a receipt for my order?,Can you send me a receipt for my purchase?,1,paraphrase
+Can I change my order after placing it?,Is it possible to edit an order I already placed?,1,paraphrase
+How do I report a missing package?,"My package never arrived, what should I do?",1,paraphrase
