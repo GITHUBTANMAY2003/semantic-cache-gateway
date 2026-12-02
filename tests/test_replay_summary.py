@@ -5,7 +5,7 @@ import json
 
 import pytest
 
-from bench.replay_summary import main, plot_rolling, summarize
+from bench.replay_summary import compare, main, plot_rolling, summarize
 
 COLUMNS = ["i", "text", "intent", "status", "x_cache", "bypass_reason", "similarity", "verifier",
            "matched_prompt", "matched_intent", "latency_ms", "completion_tokens", "finish_reason"]
@@ -124,3 +124,68 @@ def test_plot_and_cli(tmp_path, monkeypatch):
     main()
     saved = json.loads((tmp_path / "r.csv.summary.json").read_text())
     assert saved["hit_rate"] == 0.5
+
+
+# --- compare(): ROWS above as the gateway run, plus a 2-row direct run ---
+DIRECT_ROWS = [row(0, "a", "A", "", 1000, 10), row(1, "b", "B", "", 3000, 30)]
+
+
+@pytest.fixture
+def table(tmp_path):
+    write_csv(tmp_path / "direct.csv", DIRECT_ROWS)
+    write_csv(tmp_path / "tuned.csv", ROWS)
+    return compare([tmp_path / "direct.csv", tmp_path / "tuned.csv"], ["direct", "tuned"])
+
+
+def test_compare_header_and_counts(table):
+    assert "| metric | direct | tuned |" in table
+    assert "| requests | 2 | 10 |" in table
+    # tuned: 4 hits / (4 hits + 4 MISS) = 50.0%; 2 BYPASS / 10 = 20.0%
+    assert "| hit rate | 0.0% | 50.0% |" in table
+    assert "| bypass rate | 0.0% | 20.0% |" in table
+    assert "| hits (exact / semantic / verified) | 0 / 0 / 0 | 1 / 2 / 1 |" in table
+
+
+def test_compare_latency(table):
+    # tuned hits [10, 20, 30, 40]: p50 = 25; p95 = position 2.85 -> 30 + 0.85*10 = 38.5, shown as 38
+    # (format rounds a half to the even neighbour). direct has no hits.
+    assert "| hit latency p50 / p95 (ms) | - | 25 / 38 |" in table
+    # misses: direct = all requests [1000, 3000] -> 2000 / 2900; tuned MISS -> 2500 / 3850
+    assert "| miss latency p50 / p95 (ms) | 2000 / 2900 | 2500 / 3850 |" in table
+
+
+def test_compare_tokens_gpu_mismatch_truncated(table):
+    # Same numbers as the summarize tests: tuned 550 / 500 tokens, 11.2 / 6.0 s; direct 40 tokens, 4.0 s
+    assert "| tokens generated | 40 | 550 |" in table
+    assert "| tokens avoided | 0 | 500 |" in table
+    assert "| GPU-seconds generated | 4.0 | 11.2 |" in table
+    assert "| GPU-seconds avoided | 0.0 | 6.0 |" in table
+    # tuned: 1 of 4 hits has another intent = 25.0%; direct has no hits
+    assert "| intent-mismatch rate | - | 25.0% |" in table
+    assert "| truncated | 0 | 1 |" in table
+
+
+def test_compare_miss_overhead_line(table):
+    # tuned MISS p50 2500 - direct p50 2000 = +500 ms
+    assert "Median miss overhead vs direct: tuned +500 ms" in table
+
+
+def test_compare_cli(tmp_path, monkeypatch, capsys):
+    write_csv(tmp_path / "direct.csv", DIRECT_ROWS)
+    write_csv(tmp_path / "tuned.csv", ROWS)
+    out = tmp_path / "cmp.md"
+    argv = ["replay_summary.py", "--compare", str(tmp_path / "direct.csv"), str(tmp_path / "tuned.csv"),
+            "--labels", "direct", "tuned", "--out", str(out)]
+    monkeypatch.setattr("sys.argv", argv)
+    main()
+    assert "| hit rate | 0.0% | 50.0% |" in capsys.readouterr().out
+    assert "| hit rate | 0.0% | 50.0% |" in out.read_text()
+
+
+def test_plot_cli(tmp_path, monkeypatch):
+    write_csv(tmp_path / "tuned.csv", ROWS)
+    png = tmp_path / "roll.png"
+    monkeypatch.setattr("sys.argv", ["replay_summary.py", "--plot", str(tmp_path / "tuned.csv"),
+                                     "--labels", "tuned", "--out", str(png)])
+    main()
+    assert png.stat().st_size > 0

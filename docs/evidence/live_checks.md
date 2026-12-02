@@ -40,3 +40,17 @@ answered by the LLM with `X-Cache: BYPASS` (error logged). After
 
 Stats from that session: 1 BYPASS, 2 HIT-EXACT, 2 MISS → hit rate 0.5
 (bypass excluded), 326 tokens and 8.46 s of LLM time saved.
+
+## 5. Kaggle smoke test (Task 11B): vLLM 0.34.0 on a T4, CACHE_BACKEND=memory
+
+- GPU: Tesla T4 (compute capability 7.5). vLLM ready after 151 s, gateway after 30 s.
+- Direct to vLLM: 200, 86 completion tokens.
+- Gateway: 1st request MISS, same request HIT-EXACT, paraphrase HIT-SEMANTIC (similarity 0.9935).
+- Timing trial (Bitext stream): direct p50 749 ms (30 requests);
+  gateway (60 requests, cold cache): MISS p50 816 ms, HIT-VERIFIED p50 67 ms,
+  6 verified hits with 0 intent mismatches, 9 bypassed (all identifiers).
+- Projected: ~34 min (direct) / ~36 min (gateway) for 2,500 requests.
+- Redis Stack's apt package is unavailable for Ubuntu 24.04 on Kaggle, so the
+  in-memory store was used; Redis was validated locally with the same contract tests.
+- Note: the draft session's output files were lost when the session was stopped
+  (draft-session files are temporary); the numbers above were copied from the cell outputs.

@@ -1,10 +1,13 @@
 """Summarises a replay CSV (written by bench/replay.py): hit rates, latency percentiles, tokens and
 GPU-seconds generated vs avoided, and the intent-mismatch false-hit rate. Also plots the rolling hit rate.
-Usage: python bench/replay_summary.py results.csv   (prints the summary, writes results.csv.summary.json)"""
+Usage:
+  python bench/replay_summary.py results.csv     (prints the summary, writes results.csv.summary.json)
+  python bench/replay_summary.py --compare a.csv b.csv --labels direct tuned [--out table.md]
+  python bench/replay_summary.py --plot a.csv b.csv --labels pure tuned --out rolling.png"""
 
+import argparse
 import csv
 import json
-import sys
 from collections import Counter
 from pathlib import Path
 
@@ -16,6 +19,11 @@ HITS = ("HIT-EXACT", "HIT-SEMANTIC", "HIT-VERIFIED")
 def read_rows(csv_path) -> list[dict]:
     with open(csv_path, newline="") as f:
         return list(csv.DictReader(f))
+
+
+def p50_p95(values) -> dict:
+    # Rounded: percentile arithmetic leaves float noise like 3849.9999999999995.
+    return {"p50": round(float(np.percentile(values, 50)), 1), "p95": round(float(np.percentile(values, 95)), 1)}
 
 
 def kind(r: dict) -> str:
@@ -32,9 +40,7 @@ def summarize(csv_path) -> dict:
 
     latency = {}
     for k in counts:
-        values = [float(r["latency_ms"]) for r in rows if kind(r) == k]
-        # Rounded: percentile arithmetic leaves float noise like 3849.9999999999995.
-        latency[k] = {"p50": round(float(np.percentile(values, 50)), 1), "p95": round(float(np.percentile(values, 95)), 1)}
+        latency[k] = p50_p95([float(r["latency_ms"]) for r in rows if kind(r) == k])
 
     # Rows that ran the model: misses, bypasses, and everything in direct mode.
     generated = [r for r in rows if kind(r) not in HITS]
@@ -81,6 +87,48 @@ def summarize(csv_path) -> dict:
     }
 
 
+def compare(paths, labels) -> str:
+    """A markdown table with one column per run, plus the median miss overhead of each gateway run."""
+    summaries = [summarize(p) for p in paths]
+    cells = {}  # row name -> one cell per run
+    for path, s in zip(paths, summaries):
+        rows = [r for r in read_rows(path) if r["status"] == "200"]
+        hit_ms = [float(r["latency_ms"]) for r in rows if kind(r) in HITS]
+        # In direct mode every request ran the model, so all of them count as misses.
+        miss_ms = [float(r["latency_ms"]) for r in rows if kind(r) in ("MISS", "DIRECT")]
+        counts = s["counts"]
+        values = {
+            "requests": str(sum(counts.values()) + s["errors"]),
+            "hit rate": f"{s['hit_rate']:.1%}",
+            "bypass rate": f"{s['bypass_rate']:.1%}",
+            "hits (exact / semantic / verified)": " / ".join(str(counts.get(h, 0)) for h in HITS),
+            "hit latency p50 / p95 (ms)": "{p50:.0f} / {p95:.0f}".format(**p50_p95(hit_ms)) if hit_ms else "-",
+            "miss latency p50 / p95 (ms)": "{p50:.0f} / {p95:.0f}".format(**p50_p95(miss_ms)) if miss_ms else "-",
+            "tokens generated": str(s["tokens_generated"]),
+            "tokens avoided": str(s["tokens_avoided"]),
+            "GPU-seconds generated": f"{s['gpu_seconds_generated']:.1f}",
+            "GPU-seconds avoided": f"{s['gpu_seconds_avoided']:.1f}",
+            "intent-mismatch rate": f"{s['intent_mismatch_rate']['overall']:.1%}" if hit_ms else "-",
+            "truncated": str(s["truncated"]),
+        }
+        for name, value in values.items():
+            cells.setdefault(name, []).append(value)
+
+    lines = ["| metric | " + " | ".join(labels) + " |", "|---" * (len(labels) + 1) + "|"]
+    lines += [f"| {name} | " + " | ".join(row) + " |" for name, row in cells.items()]
+
+    direct = [s for s in summaries if "DIRECT" in s["counts"]]
+    if direct:
+        direct_p50 = direct[0]["latency_ms"]["DIRECT"]["p50"]
+        overheads = [
+            f"{label} {s['latency_ms']['MISS']['p50'] - direct_p50:+.0f} ms"
+            for label, s in zip(labels, summaries)
+            if "MISS" in s["latency_ms"]
+        ]
+        lines += ["", "Median miss overhead vs direct: " + ", ".join(overheads)]
+    return "\n".join(lines) + "\n"
+
+
 def plot_rolling(csv_paths, labels, out_png, window=200) -> None:
     import matplotlib
 
@@ -107,10 +155,25 @@ def plot_rolling(csv_paths, labels, out_png, window=200) -> None:
 
 
 def main() -> None:
-    csv_path = sys.argv[1]
-    result = summarize(csv_path)
-    print(json.dumps(result, indent=2))
-    Path(csv_path + ".summary.json").write_text(json.dumps(result, indent=2))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("csv", nargs="?", help="summarise one run")
+    parser.add_argument("--compare", nargs="+", help="runs to put side by side in a table")
+    parser.add_argument("--plot", nargs="+", help="runs to plot as rolling hit rate")
+    parser.add_argument("--labels", nargs="+")
+    parser.add_argument("--out", help="where to write the table or the plot")
+    args = parser.parse_args()
+
+    if args.compare:
+        table = compare(args.compare, args.labels)
+        print(table)
+        if args.out:
+            Path(args.out).write_text(table)
+    elif args.plot:
+        plot_rolling(args.plot, args.labels, args.out)
+    else:
+        result = summarize(args.csv)
+        print(json.dumps(result, indent=2))
+        Path(args.csv + ".summary.json").write_text(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
