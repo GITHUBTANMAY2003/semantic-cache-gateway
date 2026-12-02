@@ -1,0 +1,31 @@
+i,text,intent,status,x_cache,bypass_reason,similarity,verifier,matched_prompt,matched_intent,latency_ms,completion_tokens,finish_reason
+0,want assistance notifying of issues with a registration,registration_problems,200,,,,,,,493.9,30,stop
+1,i want assistance checking the termination penalties,check_cancellation_fee,200,,,,,,,713.3,47,stop
+2,i need assistance to cancel order 31229,cancel_order,200,,,,,,,656.7,43,stop
+3,i have to use the business account will ya help me,switch_account,200,,,,,,,214.7,13,stop
+4,what do i have to do to speak with somebody,contact_human_agent,200,,,,,,,966.8,64,stop
+5,what do I need to do to call customer assistance?,contact_customer_service,200,,,,,,,820.7,54,stop
+6,I have to file a customer claim,complaint,200,,,,,,,982.8,65,stop
+7,"I have  to locate my bill #00108, help me",check_invoice,200,,,,,,,643.5,42,stop
+8,i dont know what to do to change to the business account,switch_account,200,,,,,,,688.2,45,stop
+9,I cannot find the early exit charge,check_cancellation_fee,200,,,,,,,437.1,28,stop
+10,how to submit my feedback about your company?,review,200,,,,,,,643.6,42,stop
+11,is it possible to switch to the premium account,switch_account,200,,,,,,,378.3,24,stop
+12,I want to know more about the subscription to the newsletter,newsletter_subscription,200,,,,,,,527.2,34,stop
+13,want assistance to change my delivery address,change_shipping_address,200,,,,,,,408.2,26,stop
+14,assistance buying some of your article,place_order,200,,,,,,,452.6,29,stop
+15,i have to see how soon can i expect the shipmrnt i need help,delivery_period,200,,,,,,,1252.7,83,stop
+16,I want to switch an article of purchase ORD-35729,change_order,200,,,,,,,498.5,32,stop
+17,I have problems with cancelling purchase ORD-91922,cancel_order,200,,,,,,,557.1,36,stop
+18,see the early exit penalties,check_cancellation_fee,200,,,,,,,571.5,37,stop
+19,help lodging a consumer claim,complaint,200,,,,,,,215.0,13,stop
+20,i have to lodge a complaint against ur business,complaint,200,,,,,,,557.6,36,stop
+21,I want to ask for rebates,get_refund,200,,,,,,,394.4,25,stop
+22,help me to purchase some of your article,place_order,200,,,,,,,632.0,41,stop
+23,would it be possible to cancel purchase 90534?,cancel_order,200,,,,,,,810.9,53,stop
+24,how do I inform of a trouble with payments?,payment_issue,200,,,,,,,602.9,39,stop
+25,need help seeing in which situations can I request refunds,check_refund_policy,200,,,,,,,1319.0,87,stop
+26,I need help entering the bloody secondary shipping address,set_up_shipping_address,200,,,,,,,649.0,42,stop
+27,assistance notifying of a signup problem,registration_problems,200,,,,,,,663.3,43,stop
+28,i have an error setting up my shipping address,set_up_shipping_address,200,,,,,,,769.9,50,stop
+29,assistance to unsubscribe from your company newsletter,newsletter_subscription,200,,,,,,,859.2,56,stop

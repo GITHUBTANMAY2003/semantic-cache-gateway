@@ -1,0 +1,24 @@
+{
+  "errors": 0,
+  "counts": {
+    "DIRECT": 2500
+  },
+  "hit_rate": 0.0,
+  "bypass_rate": 0.0,
+  "bypass_reasons": {},
+  "latency_ms": {
+    "DIRECT": {
+      "p50": 865.3,
+      "p95": 1656.0
+    }
+  },
+  "tokens_generated": 118222,
+  "tokens_avoided": 0,
+  "gpu_seconds_generated": 2321.2043,
+  "gpu_seconds_avoided": 0.0,
+  "gpu_hits_skipped": 0,
+  "intent_mismatch_rate": {
+    "overall": 0.0
+  },
+  "truncated": 1
+}

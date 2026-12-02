@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "BYPASS": 9,
+    "HIT-EXACT": 0,
+    "HIT-SEMANTIC": 0,
+    "HIT-VERIFIED": 6,
+    "MISS": 45
+  },
+  "hit_rate": 0.1176,
+  "tokens_saved": 198,
+  "gpu_seconds_saved": 3.1,
+  "entries": 45
+}

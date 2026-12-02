@@ -1,0 +1,43 @@
+{
+  "errors": 0,
+  "counts": {
+    "MISS": 1957,
+    "BYPASS": 368,
+    "HIT-SEMANTIC": 163,
+    "HIT-EXACT": 12
+  },
+  "hit_rate": 0.08208255159474671,
+  "bypass_rate": 0.1472,
+  "bypass_reasons": {
+    "identifier": 368
+  },
+  "latency_ms": {
+    "MISS": {
+      "p50": 851.0,
+      "p95": 1655.0
+    },
+    "BYPASS": {
+      "p50": 966.4,
+      "p95": 1610.5
+    },
+    "HIT-SEMANTIC": {
+      "p50": 34.1,
+      "p95": 42.8
+    },
+    "HIT-EXACT": {
+      "p50": 1.9,
+      "p95": 2.0
+    }
+  },
+  "tokens_generated": 109479,
+  "tokens_avoided": 8904,
+  "gpu_seconds_generated": 2156.2729,
+  "gpu_seconds_avoided": 175.18370000000004,
+  "gpu_hits_skipped": 0,
+  "intent_mismatch_rate": {
+    "HIT-EXACT": 0.0,
+    "HIT-SEMANTIC": 0.0,
+    "overall": 0.0
+  },
+  "truncated": 1
+}

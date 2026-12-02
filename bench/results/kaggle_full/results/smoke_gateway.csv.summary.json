@@ -1,0 +1,37 @@
+{
+  "errors": 0,
+  "counts": {
+    "MISS": 45,
+    "BYPASS": 9,
+    "HIT-VERIFIED": 6
+  },
+  "hit_rate": 0.11764705882352941,
+  "bypass_rate": 0.15,
+  "bypass_reasons": {
+    "identifier": 9
+  },
+  "latency_ms": {
+    "MISS": {
+      "p50": 702.0,
+      "p95": 1363.1
+    },
+    "BYPASS": {
+      "p50": 755.2,
+      "p95": 1279.0
+    },
+    "HIT-VERIFIED": {
+      "p50": 70.2,
+      "p95": 77.1
+    }
+  },
+  "tokens_generated": 2486,
+  "tokens_avoided": 198,
+  "gpu_seconds_generated": 42.3142,
+  "gpu_seconds_avoided": 3.2847,
+  "gpu_hits_skipped": 0,
+  "intent_mismatch_rate": {
+    "HIT-VERIFIED": 0.0,
+    "overall": 0.0
+  },
+  "truncated": 0
+}
