@@ -216,3 +216,16 @@ async def test_admin_clear_with_right_token(client, settings, store, upstream):
     assert store.count() == 0
     r2 = await client.post("/v1/chat/completions", json=REQUEST)
     assert r2.headers["x-cache"] == "MISS"
+
+
+async def test_admin_clear_resets_stats(client, settings, upstream):
+    settings.admin_token = "secret"
+    upstream.post("/chat/completions").respond(200, json=RESPONSE)
+    await client.post("/v1/chat/completions", json=REQUEST)  # MISS
+    await client.post("/v1/chat/completions", json=REQUEST)  # HIT-EXACT
+    before = (await client.get("/stats")).json()
+    assert before["counts"]["MISS"] == 1 and before["counts"]["HIT-EXACT"] == 1
+    await client.delete("/admin/cache", headers={"Authorization": "Bearer secret"})
+    after = (await client.get("/stats")).json()
+    assert all(count == 0 for count in after["counts"].values())
+    assert after["tokens_saved"] == 0 and after["gpu_seconds_saved"] == 0

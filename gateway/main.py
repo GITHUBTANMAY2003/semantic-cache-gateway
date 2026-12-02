@@ -253,6 +253,8 @@ def create_app(
         if app.state.store is None:
             return error_response(503, "cache_unavailable", "No cache store is available (Redis was down at startup).")
         await asyncio.to_thread(app.state.store.clear)
+        # Counts restart too, so a benchmark run starts from zero.
+        app.state.stats = Stats()
         return {"cleared": True}
 
     return app
