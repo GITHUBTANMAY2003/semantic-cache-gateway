@@ -339,11 +339,12 @@ def test_real_verifier_orders_pairs(...):      # slow: score(dup pair) > score("
 - `replay.py --base-url URL --mode direct|gateway --out file.csv` sends requests **sequentially** (temperature 0, `max_tokens` 256), records per request: `text, intent, x_cache, similarity, latency_ms, completion_tokens, matched_prompt` (from response header `X-Cache-Matched-Prompt`, URL-encoded, which the gateway adds only when setting `debug_headers: bool = False` is true; add the field to `Settings` and a test in `tests/test_semantic_cache.py`).
 - Summary function `summarize(csv) -> dict`: hit rate by type, bypass rate, p50/p95 latency by type, tokens and GPU-seconds avoided, intent-mismatch false-hit rate; plus rolling hit rate plot.
 
-- [ ] **Step 1:** Unit test `summarize` on a 10-row fixture CSV with hand-computed numbers → implement → PASS.
-- [ ] **Step 2: Kaggle smoke test (do this early, week 1):** notebook starts vLLM, Redis Stack server binary, uvicorn gateway; one request works through the gateway. If Redis fails, set store to MemoryStore and note it.
-- [ ] **Step 3:** Run three modes on T4: direct, gateway pure-0.98 (`VERIFIER_ENABLED=false`), gateway tuned. Overhead: run `replay.py` once with an empty cache and fresh unique prompts, comparing direct vs gateway miss latency.
-- [ ] **Step 4:** Sample 200 hits into `hand_check_sample.csv`; Tanmay labels `wrong_for_user` 0/1. Final false-hit rate = max(intent-mismatch rate, hand-check rate).
+- [x] **Step 1:** Unit test `summarize` on a 10-row fixture CSV with hand-computed numbers → implement → PASS.
+- [x] **Step 2: Kaggle smoke test (do this early, week 1):** notebook starts vLLM, Redis Stack server binary, uvicorn gateway; one request works through the gateway. If Redis fails, set store to MemoryStore and note it.
+- [x] **Step 3:** Run three modes on T4: direct, gateway pure-0.98 (`VERIFIER_ENABLED=false`), gateway tuned. Overhead: run `replay.py` once with an empty cache and fresh unique prompts, comparing direct vs gateway miss latency.
+- [x] **Step 4:** Sample 200 hits into `hand_check_sample.csv`; Tanmay labels `wrong_for_user` 0/1. Final false-hit rate = max(intent-mismatch rate, hand-check rate).
 - [ ] **Step 5: Commit** results + notebook. **Step 6 (checkpoint):** explain why sequential replay is needed for honest GPU-seconds.
+- Results: `bench/results/kaggle_full/benchmark_summary.md`.
 
 ---
 

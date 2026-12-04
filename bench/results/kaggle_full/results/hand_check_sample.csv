@@ -1,201 +1,201 @@
 i,x_cache,text,matched_prompt,intent,matched_intent,similarity,verifier,wrong_for_user
-54,HIT-VERIFIED,I need help buying several of your article,assistance buying some of your article,place_order,place_order,0.9673,0.9916,
-64,HIT-VERIFIED,can you help me notifying of an issue with payment?,how do I inform of a trouble with payments?,payment_issue,payment_issue,0.9220,0.9493,
-105,HIT-VERIFIED,help to see at what time I can contact customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9591,0.9594,
-172,HIT-VERIFIED,I can't find the early termination fee,I cannot find the early exit charge,check_cancellation_fee,check_cancellation_fee,0.8924,0.9416,
-183,HIT-VERIFIED,I want help checking your payment options,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9385,0.9792,
-198,HIT-VERIFIED,see in which cases can I request to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9508,0.9870,
-206,HIT-VERIFIED,I need assistance ordering some of your article,assistance buying some of your article,place_order,place_order,0.9323,0.9815,
-263,HIT-VERIFIED,find information abou changing the address,i want  information about changing the address,change_shipping_address,change_shipping_address,0.9327,0.9418,
-268,HIT-VERIFIED,i want help trying to edit my delivery address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9549,0.9898,
-284,HIT-VERIFIED,I want to see at what time I can call customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9420,0.9906,
-344,HIT-VERIFIED,I don't know how I can contact customer assistance,I don't know what I need to do to contact customer service,contact_customer_service,contact_customer_service,0.9279,0.9528,
-381,HIT-VERIFIED,I want assistance to modify the shipping address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9157,0.9409,
-383,HIT-VERIFIED,want assistance to make a consumer claim against ur business,help lodging a claim against ur business,complaint,complaint,0.9043,0.9830,
-402,HIT-VERIFIED,I don't know what I have to do to set up my shipping address,I want help to set my shipping address up,set_up_shipping_address,set_up_shipping_address,0.9414,0.9262,
-405,HIT-VERIFIED,where can I check what hours I can contact customer support?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8905,0.9537,
-422,HIT-VERIFIED,i need help to receive fucking compensations,i need help to obtain compensations,get_refund,get_refund,0.9189,0.9912,
-426,HIT-VERIFIED,can I see at what time I can contact customer assistance?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9542,0.9631,
-449,HIT-VERIFIED,I need help checking the allowed payment modalities,want help checking the allowed payment methods,check_payment_methods,check_payment_methods,0.9431,0.9880,
-456,HIT-VERIFIED,I want assistance to see your damn money back guarantee,"I have got to see your money back policy, help me",check_refund_policy,check_refund_policy,0.9151,0.9925,
-457,HIT-VERIFIED,i wabt assistance to send my feedback for a service,want help submitting my feedback about your services,review,review,0.9143,0.9381,
-460,HIT-VERIFIED,need help to request rebates of my money,can you help me receiving rebates of money?,get_refund,get_refund,0.9437,0.9490,
-484,HIT-VERIFIED,show me the bill from David,how to check the bill from David,check_invoice,check_invoice,0.9058,0.9202,
-501,HIT-VERIFIED,i want help seeing what hours i can call customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8959,0.9861,
-502,HIT-VERIFIED,assistance to report an issue with a sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9528,0.9525,
-518,HIT-SEMANTIC,I want help to check your accepted payment options,want help to check the accepted payment options,check_payment_methods,check_payment_methods,0.9804,,
-524,HIT-VERIFIED,I need assistance leaving a review about a product,can you help me leave an opinion foor a product?,review,review,0.9032,0.9946,
-526,HIT-VERIFIED,help me seeing the current status of my reimbursement,"I want to see the damn status of my reimbursement, help me",track_refund,track_refund,0.9590,0.9377,
-529,HIT-VERIFIED,"I need to check the available payment methods, help me","I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9663,0.9663,
-558,HIT-VERIFIED,can you help me sending my feedback for your services?,want help submitting my feedback about your services,review,review,0.9551,0.9397,
-590,HIT-VERIFIED,how can isubmit my feedback for ur company,how to submit my feedback about your company?,review,review,0.9183,0.9255,
-591,HIT-VERIFIED,help me set up the shipping address,I want help to set my shipping address up,set_up_shipping_address,set_up_shipping_address,0.9720,0.9673,
-602,HIT-VERIFIED,I need to create a pro account,I want assistance to open a different damn pro account,create_account,create_account,0.9048,0.9973,
-629,HIT-VERIFIED,can you help me create a premium account?,i need assistance changing to the premium account,create_account,switch_account,0.8827,0.9778,
-632,HIT-VERIFIED,edit business account,change to business account,edit_account,switch_account,0.9351,0.9077,
-635,HIT-VERIFIED,how to shop a few of ur article,wanna shop a few of ur article,place_order,place_order,0.9387,0.9561,
-639,HIT-VERIFIED,updating info on standard account,updating informtaion on standard account,edit_account,edit_account,0.9513,0.9925,
-649,HIT-VERIFIED,I don't know what to do to inform of an issue with a signup,I do not know what to do to inform of a sign-up issue,registration_problems,registration_problems,0.9760,0.9726,
-651,HIT-VERIFIED,need help speaking with an agent,assistance talking to an agent,contact_human_agent,contact_human_agent,0.9696,0.9831,
-673,HIT-VERIFIED,"I have entered a wrong goddamn address, how could I edit it?","I entered a wrong address, update it",change_shipping_address,change_shipping_address,0.9381,0.9556,
-689,HIT-VERIFIED,I don't know how I could change to the premium account,i need assistance changing to the premium account,switch_account,switch_account,0.9564,0.9835,
-725,HIT-VERIFIED,can I see what hours I can call customer assistance?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8791,0.9716,
-745,HIT-VERIFIED,I have troubles trying to change my address,i have a trouble trying to update my address,change_shipping_address,change_shipping_address,0.9562,0.9757,
-783,HIT-VERIFIED,I do not know how to buy several of your product,I don't know how to purchase a few of your item,place_order,place_order,0.9288,0.9881,
-785,HIT-VERIFIED,i dont know what i need to do to demand my money back,i dont know what to do to obtain my money back,get_refund,get_refund,0.9248,0.9697,
-794,HIT-VERIFIED,I'm trying to know if there is anything new on my refund,I need help to know if there are any updates on my refund,track_refund,track_refund,0.9440,0.9677,
-804,HIT-VERIFIED,need to report troubles with online payment,I need assistance reporting issues with online payments,payment_issue,payment_issue,0.9640,0.9943,
-812,HIT-VERIFIED,i want help checking in which cases can i ask for a refund,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9337,0.9938,
-814,HIT-VERIFIED,show me at what time I can reach customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9231,0.9785,
-819,HIT-VERIFIED,"I do not have a pro account yet, help me register","I ain't registered yet, I need to create a damn pro account",create_account,create_account,0.9454,0.9969,
-825,HIT-VERIFIED,assistance to see what hours i can call customer service,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9059,0.9195,
-842,HIT-SEMANTIC,help seeing in what situations can I request to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9841,,
-845,HIT-VERIFIED,help me to check ur available payment methods,"I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9575,0.9378,
-865,HIT-VERIFIED,want assistance listing the accepted payment modalities,want help listing the accepted payment methods,check_payment_methods,check_payment_methods,0.9234,0.9808,
-889,HIT-VERIFIED,want help seeing the current status of my reimbursement,"I want to see the damn status of my reimbursement, help me",track_refund,track_refund,0.9600,0.9624,
-897,HIT-VERIFIED,I want assistance seeing the methods for shipment,find information about the methods for shipment,delivery_options,delivery_options,0.9440,0.9526,
-906,HIT-VERIFIED,I want to change my user info,need help to modify my user information,edit_account,edit_account,0.9237,0.9414,
-932,HIT-VERIFIED,correct information on premium account,correcting info on premium account,edit_account,edit_account,0.9452,0.9715,
-933,HIT-VERIFIED,tell me what hours I can get in touch with customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8937,0.9800,
-936,HIT-VERIFIED,how can I report troubles with online payments?,how do I inform of a problem with online payments?,payment_issue,payment_issue,0.9704,0.9523,
-939,HIT-VERIFIED,give me informatipn about the termination of a pro account,information about the cancellation of a pro account,delete_account,delete_account,0.9400,0.9948,
-941,HIT-VERIFIED,I need assistance requesting a refund of money,I need help receiving refunds,get_refund,get_refund,0.9260,0.9803,
-943,HIT-VERIFIED,see in what situations can I ask for a refund,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9560,0.9829,
-953,HIT-VERIFIED,want assistance to speak with someone,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9532,0.9971,
-957,HIT-VERIFIED,need assistance to see in what cases can i ask for refunds,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9647,0.9944,
-988,HIT-VERIFIED,I don't know what to do to change to the standard account,i want assistance changing tp the standard account,switch_account,switch_account,0.9069,0.9904,
-996,HIT-VERIFIED,I need  help speaking with customer assistance,can ya help me speak wih customer assistance,contact_customer_service,contact_customer_service,0.9538,0.9570,
-1004,HIT-SEMANTIC,help me cancelling my newsletter subscription,help me canceling the newsletter subscription,newsletter_subscription,newsletter_subscription,0.9963,,
-1039,HIT-VERIFIED,"I cannot find the early termination fee, I need help","I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.8960,0.9695,
-1047,HIT-VERIFIED,I am trying to see in which cases can I ask to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9356,0.9869,
-1065,HIT-SEMANTIC,I need assistance changing the address,help me change the address,change_shipping_address,change_shipping_address,0.9808,,
-1091,HIT-VERIFIED,I need assistance to check your reimbursement policy,I don't know how I can check your reimbursement policy,check_refund_policy,check_refund_policy,0.9474,0.9071,
-1100,HIT-VERIFIED,inform of payment problems,wanna inform of issues with payment,payment_issue,payment_issue,0.9496,0.9661,
-1112,HIT-VERIFIED,"I would like to enter my shipping address , how to do it?","I have got to enter a new shipping address, how do I do it ?",set_up_shipping_address,set_up_shipping_address,0.9471,0.9641,
-1140,HIT-VERIFIED,"I cannot pay, help reporting goddamn problems with payments",i cannot pay help me to report issues with payment,payment_issue,payment_issue,0.9531,0.9920,
-1147,HIT-VERIFIED,need to set up the secondary shipping address,I want to set my secondary delivery address up,set_up_shipping_address,set_up_shipping_address,0.9420,0.9169,
-1154,HIT-VERIFIED,"I have entered a wrong shipping address, I want to modify it","I entered a wrong shipping address, how do I correct it?",change_shipping_address,change_shipping_address,0.9526,0.9121,
-1158,HIT-SEMANTIC,help changing to the premium account,i need assistance changing to the premium account,switch_account,switch_account,0.9854,,
-1180,HIT-SEMANTIC,I do not know what I need to do to buy an article,I do not know what I have to do to buy an article,place_order,place_order,0.9906,,
-1195,HIT-VERIFIED,i want help to see when will my item arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9416,0.9770,
-1196,HIT-VERIFIED,need to leave a fucking review for ur products,can I leave a review about your products?,review,review,0.8952,0.9750,
-1197,HIT-VERIFIED,i do not know what to do to request refunds,I need help receiving refunds,get_refund,get_refund,0.9341,0.9245,
-1201,HIT-SEMANTIC,help me knowing if there are any updates on the refund,I need help to know if there are any updates on my refund,track_refund,track_refund,0.9837,,
-1210,HIT-VERIFIED,i do not know how i can see the early termination penalties,want help to check the early termination penalties,check_cancellation_fee,check_cancellation_fee,0.9336,0.9476,
-1236,HIT-VERIFIED,could you help me leave feedback about a product?,can you help me leave an opinion foor a product?,review,review,0.9359,0.9963,
-1247,HIT-VERIFIED,could uhelp me report a trouble with online payment,how do I inform of a problem with online payments?,payment_issue,payment_issue,0.9125,0.9892,
-1251,HIT-VERIFIED,"I have to check the fucking withdrawal charges, I need help",I need help  checking the withdrawal charges,check_cancellation_fee,check_cancellation_fee,0.9525,0.9961,
-1287,HIT-VERIFIED,I am trying to chat with someone,I try to chat with somebody,contact_human_agent,contact_human_agent,0.9590,0.9623,
-1293,HIT-VERIFIED,change details on student account,changing data on student  account,edit_account,edit_account,0.9341,0.9717,
-1305,HIT-VERIFIED,I try to submit some feedback for your company,I need help to send my feedback for your company,review,review,0.9429,0.9497,
-1326,HIT-VERIFIED,how can I earn some of your article?,need assistance to earn an article,place_order,place_order,0.8937,0.9242,
-1365,HIT-VERIFIED,i do not know how to speak with an assistant,I don't know what I have to do to talk to an assistant,contact_human_agent,contact_human_agent,0.9443,0.9645,
-1375,HIT-VERIFIED,can ya help me lits the available payment options,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9603,0.9951,
-1393,HIT-VERIFIED,I have to see what payment options are available,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9627,0.9950,
-1394,HIT-VERIFIED,I need assistance to list the allowed payment methods,"I want to see what damn payment methods are allowed, help me",check_payment_methods,check_payment_methods,0.9520,0.9462,
-1397,HIT-SEMANTIC,want help restoring the pin code of my user account,how can I restore my user PIN code?,recover_password,recover_password,0.9818,,
-1414,HIT-VERIFIED,I want assistance to speak to a fucking live agent,can you help me speak with a live agent?,contact_human_agent,contact_human_agent,0.9260,0.9587,
-1472,HIT-VERIFIED,I want assistance reporting issues with a sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9531,0.9510,
-1488,HIT-VERIFIED,see in whnich situations can I request my money back,I try to check in what cases can I request my money back,check_refund_policy,check_refund_policy,0.9042,0.9807,
-1489,HIT-VERIFIED,I need to see my invoices from Omar,I want help to check my damn invoice from Omar,check_invoice,check_invoice,0.9538,0.9932,
-1500,HIT-VERIFIED,i want assistance to removce the premium account,i need assistance changing to the premium account,delete_account,switch_account,0.9358,0.9969,
-1505,HIT-VERIFIED,where can i see my fucking bill from Sara,where do I get my damn bills from Sara?,check_invoice,get_invoice,0.9121,0.9902,
-1508,HIT-VERIFIED,I call to send my feedback,"I need to send feedback, how can I do it?",review,review,0.8731,0.9163,
-1556,HIT-SEMANTIC,I want assistance checking the early exit fee,"I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.9887,,
-1568,HIT-VERIFIED,"I am looking for shipping periods, I need help to find them","I am looking for the shipping periods, how can I find them ?",delivery_period,delivery_period,0.9761,0.9223,
-1574,HIT-VERIFIED,help me seeing the early exit fee,could you help me to see the early exit fees?,check_cancellation_fee,check_cancellation_fee,0.9788,0.9085,
-1577,HIT-VERIFIED,assistance to see when my order is going to arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9490,0.9530,
-1589,HIT-VERIFIED,can I order from India?,is it possible to place an order from India?,delivery_options,delivery_options,0.9532,0.9944,
-1599,HIT-VERIFIED,show me the cancellation penalty,can you help me checking the bloody cancellation penalty?,check_cancellation_fee,check_cancellation_fee,0.9421,0.9528,
-1601,HIT-SEMANTIC,I do not know how to notify of a sign-up error,i do not know how i could notify of a sign-up error,registration_problems,registration_problems,0.9842,,
-1611,HIT-VERIFIED,seeing your money back policy,how do I see your money back policy?,check_refund_policy,check_refund_policy,0.9625,0.9416,
-1623,HIT-VERIFIED,i have got to contact an agent,I want to contact an agent,contact_human_agent,contact_human_agent,0.9631,0.9767,
-1638,HIT-VERIFIED,can you help me creating a pro account?,give me information about creating pro accounts,create_account,create_account,0.9380,0.9891,
-1672,HIT-SEMANTIC,I call to check how soon can I expect the item,I call to check how soon can I expect my item,delivery_period,delivery_period,0.9962,,
-1683,HIT-VERIFIED,i need help to locate the bills from Rahul,need assistance to get the bill from Rahul,check_invoice,get_invoice,0.9152,0.9860,
-1685,HIT-VERIFIED,could you help me check my invoices from Anna?,"I need to see the invoices from Maria, can you help me?",check_invoice,check_invoice,0.8772,0.9432,
-1693,HIT-VERIFIED,can you help me to see what delivery options I have?,"I need to see what delivery methods you offer, help me",delivery_options,delivery_options,0.9145,0.9633,
-1699,HIT-VERIFIED,updating data on standard account,updating informtaion on standard account,edit_account,edit_account,0.9283,0.9814,
-1711,HIT-VERIFIED,I don't know what I need to do to make a consumer claim,I want to make a consumer claim,complaint,complaint,0.9109,0.9810,
-1720,HIT-VERIFIED,i have got to update the info included on my account,wanna update the details on my account,edit_account,edit_account,0.9338,0.9433,
-1723,HIT-VERIFIED,help me seeing what hours I can call customer service,what hours can i get in touch with customer service,contact_customer_service,contact_customer_service,0.9389,0.9712,
-1739,HIT-VERIFIED,I want to shop a few of your product,I want assistance to acquire several  of your product,place_order,place_order,0.9137,0.9946,
-1757,HIT-VERIFIED,i have got to see the available payment modalities,can i see what payment payment modalities are available,check_payment_methods,check_payment_methods,0.9266,0.9736,
-1768,HIT-SEMANTIC,i need help to notify of an issue with payment,help to notify of payment issues,payment_issue,payment_issue,0.9803,,
-1772,HIT-VERIFIED,help me solve troubles with payments,wantr help to solve issues with payment,payment_issue,payment_issue,0.9439,0.9791,
-1774,HIT-VERIFIED,I'm trying to rset the pwd of my user profile,i try to restore the pwd of my user profile,recover_password,recover_password,0.8718,0.9556,
-1785,HIT-VERIFIED,awnt assistance talking to an agent,assistance talking to an agent,contact_human_agent,contact_human_agent,0.9598,0.9585,
-1799,HIT-EXACT,changkng to basic account,changkng to basic account,switch_account,switch_account,,,
-1803,HIT-VERIFIED,i weant help using the student account,need assistance with opening my student account,switch_account,create_account,0.9192,0.9953,
-1804,HIT-VERIFIED,need assistance to ssubscribe to your company newsletter,need help to receive your company newsletter,newsletter_subscription,newsletter_subscription,0.9333,0.9733,
-1807,HIT-VERIFIED,I am looking for information about the delivery period,information about the delivery period,delivery_period,delivery_period,0.9567,0.9552,
-1815,HIT-VERIFIED,help informing of a fucking payment problem,i want help to report a payment issue,payment_issue,payment_issue,0.9229,0.9892,
-1819,HIT-VERIFIED,I try to see th accepted payment options,want help to check the accepted payment options,check_payment_methods,check_payment_methods,0.9353,0.9665,
-1828,HIT-VERIFIED,need assistance to see how soon can I expect theorder,i have to see how soon can i expect the shipmrnt i need help,delivery_period,delivery_period,0.9033,0.9774,
-1841,HIT-VERIFIED,can you help me write a comment for your products?,I want help submitting my feedback about your products,review,review,0.9126,0.9620,
-1861,HIT-VERIFIED,where to create a premium account for my daughter?,opening new premium account for daughter,create_account,create_account,0.9221,0.9704,
-1875,HIT-VERIFIED,what do I have to do to cancel a premium account?,i dont know what to do to remove the premium account,delete_account,delete_account,0.9165,0.9912,
-1888,HIT-VERIFIED,how do I see how soon can I expect the goddamn product?,help checking how soon can I expect the product,delivery_period,delivery_period,0.9395,0.9492,
-1891,HIT-VERIFIED,when is my purchase gonna arrive,I am trying to see when will my purchase arrive,delivery_period,delivery_period,0.9347,0.9469,
-1894,HIT-VERIFIED,I want assistance checking when my order is going to arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9319,0.9315,
-1897,HIT-VERIFIED,wanna list the available payment methods can ya help me,i want help listing u payment methods,check_payment_methods,check_payment_methods,0.9392,0.9771,
-1905,HIT-VERIFIED,I don't know how I could see the early termination penalties,want help to check the early termination penalties,check_cancellation_fee,check_cancellation_fee,0.9099,0.9222,
-1929,HIT-VERIFIED,issues setting the shipping address up,there are issues setting up the shipping address,set_up_shipping_address,set_up_shipping_address,0.9723,0.9726,
-1937,HIT-VERIFIED,I have to see in which cases can I request my money back,I try to check in what cases can I request my money back,check_refund_policy,check_refund_policy,0.9682,0.9898,
-1941,HIT-VERIFIED,could ya help me to use the standard account,I need help to open a standard account,switch_account,create_account,0.9410,0.9906,
-1961,HIT-VERIFIED,what do i need to do to check the payment methods,"I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9378,0.9588,
-1968,HIT-VERIFIED,I want assistance contacting someone,help me to contact someone,contact_human_agent,contact_human_agent,0.9638,0.9592,
-1969,HIT-VERIFIED,I do not know what I need to do to buy an product,I don't know what I have to do to buy a product,place_order,place_order,0.9792,0.9889,
-1973,HIT-VERIFIED,can ugive me information about changing my delivery address,tell me more about a delivery address change,change_shipping_address,change_shipping_address,0.9534,0.9479,
-1975,HIT-VERIFIED,"I want to update the damn user data, how could I do it?","I have to update my user account, how could I do it?",edit_account,edit_account,0.9009,0.9664,
-2003,HIT-VERIFIED,help me to change the delivery address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9782,0.9797,
-2004,HIT-VERIFIED,I need assistance seeing the early exit fee,"I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.9786,0.9954,
-2013,HIT-VERIFIED,help me seeing at what time I can call customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9317,0.9366,
-2020,HIT-VERIFIED,help me to check what delivery methods i can choose,I want to check what delivery methods are available,delivery_options,delivery_options,0.9496,0.9010,
-2022,HIT-VERIFIED,assistance to speak to someone,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9311,0.9912,
-2032,HIT-SEMANTIC,I want assistance to notify of an error with a registration,i need assistance to notify of an error with registrations,registration_problems,registration_problems,0.9875,,
-2035,HIT-VERIFIED,can I open a premium account for my daughter?,opening new premium account for daughter,create_account,create_account,0.9493,0.9899,
-2044,HIT-VERIFIED,how do I shop a few of your item?,I need help shopping several of your item,place_order,place_order,0.8865,0.9552,
-2055,HIT-VERIFIED,"I want to see what shipment methods are there, I need help",where do I check what shipment methods are available?,delivery_options,delivery_options,0.9489,0.9298,
-2059,HIT-VERIFIED,creating business account,how to create a business account,create_account,create_account,0.9726,0.9721,
-2072,HIT-VERIFIED,is it possible to see when will my purchase arrive,I am trying to see when will my purchase arrive,delivery_period,delivery_period,0.9609,0.9864,
-2080,HIT-VERIFIED,have a question about the cancellation of my business account,give me information about business account cancellations,delete_account,delete_account,0.9398,0.9295,
-2102,HIT-VERIFIED,I need help to list your payment methods,i want help listing u payment methods,check_payment_methods,check_payment_methods,0.9571,0.9132,
-2108,HIT-VERIFIED,i have got to check the rebate current status,"I have to check the status of my rebate, I need help",track_refund,track_refund,0.9535,0.9689,
-2109,HIT-VERIFIED,is it possible to see the payment modalities?,can i see what payment payment modalities are available,check_payment_methods,check_payment_methods,0.9678,0.9453,
-2111,HIT-VERIFIED,editing basic  account,editing data on basic account,edit_account,edit_account,0.9568,0.9564,
-2156,HIT-SEMANTIC,assistance setting another delivery address up,help me setting another delivery address up,set_up_shipping_address,set_up_shipping_address,0.9886,,
-2180,HIT-SEMANTIC,can i place an order from Lyon,is it possible to place an order from Lyon?,delivery_options,delivery_options,0.9828,,
-2183,HIT-VERIFIED,can I open a basic account for my daughter?,opening new student account for daughter,create_account,create_account,0.8741,0.9580,
-2184,HIT-VERIFIED,I don't know what I have to do to see the early exit fee,I do not know what I need to do to see the early exit charge,check_cancellation_fee,check_cancellation_fee,0.9479,0.9804,
-2187,HIT-VERIFIED,can you help me canceling the goddamn platinum account?,I try to delete my platinum account,delete_account,delete_account,0.8906,0.9525,
-2231,HIT-VERIFIED,their is a problem submitting a secondary delivery address,I have problems submitting the secondary delivery address,set_up_shipping_address,set_up_shipping_address,0.9798,0.9398,
-2245,HIT-VERIFIED,i have problems with the cancellation of a student account,problems with student account cancellations,delete_account,delete_account,0.9705,0.9745,
-2258,HIT-SEMANTIC,I do not know what I need to do to contact customer service,I don't know what I need to do to contact customer service,contact_customer_service,contact_customer_service,0.9947,,
-2268,HIT-VERIFIED,I want assistance seeing the cancellation charge,help me check the cancellation charge,check_cancellation_fee,check_cancellation_fee,0.9633,0.9492,
-2286,HIT-VERIFIED,I don't know how to track my reimbursement,what do I need to do to track my reimbursement?,track_refund,track_refund,0.9535,0.9452,
-2293,HIT-VERIFIED,I don't know what to do to contact an assistant,I don't know what I have to do to talk to an assistant,contact_human_agent,contact_human_agent,0.9265,0.9767,
-2294,HIT-VERIFIED,I want help to see in which cases can I ask for refunds,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9606,0.9955,
-2323,HIT-VERIFIED,I don't know what I need to do to switch to the pro account,I want assistance to open a different damn pro account,switch_account,create_account,0.8789,0.9925,
-2328,HIT-VERIFIED,i have to demand a rebate,I want to ask for rebates,get_refund,get_refund,0.9402,0.9903,
-2344,HIT-VERIFIED,could you help me speak to somebody?,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9268,0.9448,
-2355,HIT-VERIFIED,wanna send some feedback for ur company i need help,I need help to send my feedback for your company,review,review,0.9562,0.9896,
-2384,HIT-VERIFIED,need assistance notifying of an issue with sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9626,0.9885,
-2395,HIT-VERIFIED,want assistance to see what shipment methods are there,I want to see what shipment methods are available,delivery_options,delivery_options,0.9776,0.9840,
-2399,HIT-VERIFIED,can ay help me to inform of issues with payment,wanna inform of issues with payment,payment_issue,payment_issue,0.9653,0.9511,
-2402,HIT-VERIFIED,where can I find information about the methods for shipping?,"I need to see the methods for shipping, how to do it?",delivery_options,delivery_options,0.9276,0.9486,
-2404,HIT-VERIFIED,new gold account for wife,create gold accountfor wife,create_account,create_account,0.9447,0.9965,
-2418,HIT-VERIFIED,where do I check what hours I can call customer service?,what hours can i get in touch with customer service,contact_customer_service,contact_customer_service,0.9095,0.9338,
-2423,HIT-VERIFIED,need help speaking with a operator,I need help chatting with an operator,contact_human_agent,contact_human_agent,0.9458,0.9845,
-2433,HIT-SEMANTIC,modify info on pro account,modifying information on pro account,edit_account,edit_account,0.9860,,
-2438,HIT-SEMANTIC,where to notify of an error with signup?,where to notify of errors with sign-up?,registration_problems,registration_problems,0.9809,,
-2446,HIT-VERIFIED,what payment options do you accept?,"I would like to see what payment options you accept, help me",check_payment_methods,check_payment_methods,0.9492,0.9171,
-2463,HIT-VERIFIED,I want assistance solving a trouble with payments,wantr help to solve issues with payment,payment_issue,payment_issue,0.9445,0.9935,
-2465,HIT-VERIFIED,i need help to reset my account password,"I forgot my account password, how t reset it?",recover_password,recover_password,0.9134,0.9730,
-2474,HIT-VERIFIED,I have got to notify of troubles with payments,notifying of trouble with payment,payment_issue,payment_issue,0.9498,0.9732,
-2475,HIT-SEMANTIC,help me to correct my address,help correcting my address,change_shipping_address,change_shipping_address,0.9875,,
-2480,HIT-VERIFIED,updating info on platinum account,modifying details on platinum account,edit_account,edit_account,0.9178,0.9214,
-2484,HIT-VERIFIED,I am trying to find information about a student account removal,question about my student account removal,delete_account,delete_account,0.9310,0.9266,
-2488,HIT-VERIFIED,I need help to report an issue with signup,help me to report an issue with a sign-up,registration_problems,registration_problems,0.9758,0.9871,
-2497,HIT-SEMANTIC,what do I have to do to see the allowed payment methods?,how can I see the allowed payment methods?,check_payment_methods,check_payment_methods,0.9810,,
-2499,HIT-VERIFIED,I don't know how I can see your payment methods,is it possible to see your available payment methods?,check_payment_methods,check_payment_methods,0.9326,0.9436,
+54,HIT-VERIFIED,I need help buying several of your article,assistance buying some of your article,place_order,place_order,0.9673,0.9916,0
+64,HIT-VERIFIED,can you help me notifying of an issue with payment?,how do I inform of a trouble with payments?,payment_issue,payment_issue,0.9220,0.9493,0
+105,HIT-VERIFIED,help to see at what time I can contact customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9591,0.9594,0
+172,HIT-VERIFIED,I can't find the early termination fee,I cannot find the early exit charge,check_cancellation_fee,check_cancellation_fee,0.8924,0.9416,0
+183,HIT-VERIFIED,I want help checking your payment options,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9385,0.9792,0
+198,HIT-VERIFIED,see in which cases can I request to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9508,0.9870,0
+206,HIT-VERIFIED,I need assistance ordering some of your article,assistance buying some of your article,place_order,place_order,0.9323,0.9815,0
+263,HIT-VERIFIED,find information abou changing the address,i want  information about changing the address,change_shipping_address,change_shipping_address,0.9327,0.9418,0
+268,HIT-VERIFIED,i want help trying to edit my delivery address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9549,0.9898,0
+284,HIT-VERIFIED,I want to see at what time I can call customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9420,0.9906,0
+344,HIT-VERIFIED,I don't know how I can contact customer assistance,I don't know what I need to do to contact customer service,contact_customer_service,contact_customer_service,0.9279,0.9528,0
+381,HIT-VERIFIED,I want assistance to modify the shipping address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9157,0.9409,0
+383,HIT-VERIFIED,want assistance to make a consumer claim against ur business,help lodging a claim against ur business,complaint,complaint,0.9043,0.9830,0
+402,HIT-VERIFIED,I don't know what I have to do to set up my shipping address,I want help to set my shipping address up,set_up_shipping_address,set_up_shipping_address,0.9414,0.9262,0
+405,HIT-VERIFIED,where can I check what hours I can contact customer support?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8905,0.9537,0
+422,HIT-VERIFIED,i need help to receive fucking compensations,i need help to obtain compensations,get_refund,get_refund,0.9189,0.9912,0
+426,HIT-VERIFIED,can I see at what time I can contact customer assistance?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9542,0.9631,0
+449,HIT-VERIFIED,I need help checking the allowed payment modalities,want help checking the allowed payment methods,check_payment_methods,check_payment_methods,0.9431,0.9880,0
+456,HIT-VERIFIED,I want assistance to see your damn money back guarantee,"I have got to see your money back policy, help me",check_refund_policy,check_refund_policy,0.9151,0.9925,0
+457,HIT-VERIFIED,i wabt assistance to send my feedback for a service,want help submitting my feedback about your services,review,review,0.9143,0.9381,0
+460,HIT-VERIFIED,need help to request rebates of my money,can you help me receiving rebates of money?,get_refund,get_refund,0.9437,0.9490,0
+484,HIT-VERIFIED,show me the bill from David,how to check the bill from David,check_invoice,check_invoice,0.9058,0.9202,0
+501,HIT-VERIFIED,i want help seeing what hours i can call customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8959,0.9861,0
+502,HIT-VERIFIED,assistance to report an issue with a sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9528,0.9525,0
+518,HIT-SEMANTIC,I want help to check your accepted payment options,want help to check the accepted payment options,check_payment_methods,check_payment_methods,0.9804,,0
+524,HIT-VERIFIED,I need assistance leaving a review about a product,can you help me leave an opinion foor a product?,review,review,0.9032,0.9946,0
+526,HIT-VERIFIED,help me seeing the current status of my reimbursement,"I want to see the damn status of my reimbursement, help me",track_refund,track_refund,0.9590,0.9377,0
+529,HIT-VERIFIED,"I need to check the available payment methods, help me","I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9663,0.9663,0
+558,HIT-VERIFIED,can you help me sending my feedback for your services?,want help submitting my feedback about your services,review,review,0.9551,0.9397,0
+590,HIT-VERIFIED,how can isubmit my feedback for ur company,how to submit my feedback about your company?,review,review,0.9183,0.9255,0
+591,HIT-VERIFIED,help me set up the shipping address,I want help to set my shipping address up,set_up_shipping_address,set_up_shipping_address,0.9720,0.9673,0
+602,HIT-VERIFIED,I need to create a pro account,I want assistance to open a different damn pro account,create_account,create_account,0.9048,0.9973,0
+629,HIT-VERIFIED,can you help me create a premium account?,i need assistance changing to the premium account,create_account,switch_account,0.8827,0.9778,1
+632,HIT-VERIFIED,edit business account,change to business account,edit_account,switch_account,0.9351,0.9077,1
+635,HIT-VERIFIED,how to shop a few of ur article,wanna shop a few of ur article,place_order,place_order,0.9387,0.9561,0
+639,HIT-VERIFIED,updating info on standard account,updating informtaion on standard account,edit_account,edit_account,0.9513,0.9925,0
+649,HIT-VERIFIED,I don't know what to do to inform of an issue with a signup,I do not know what to do to inform of a sign-up issue,registration_problems,registration_problems,0.9760,0.9726,0
+651,HIT-VERIFIED,need help speaking with an agent,assistance talking to an agent,contact_human_agent,contact_human_agent,0.9696,0.9831,0
+673,HIT-VERIFIED,"I have entered a wrong goddamn address, how could I edit it?","I entered a wrong address, update it",change_shipping_address,change_shipping_address,0.9381,0.9556,0
+689,HIT-VERIFIED,I don't know how I could change to the premium account,i need assistance changing to the premium account,switch_account,switch_account,0.9564,0.9835,0
+725,HIT-VERIFIED,can I see what hours I can call customer assistance?,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8791,0.9716,0
+745,HIT-VERIFIED,I have troubles trying to change my address,i have a trouble trying to update my address,change_shipping_address,change_shipping_address,0.9562,0.9757,0
+783,HIT-VERIFIED,I do not know how to buy several of your product,I don't know how to purchase a few of your item,place_order,place_order,0.9288,0.9881,0
+785,HIT-VERIFIED,i dont know what i need to do to demand my money back,i dont know what to do to obtain my money back,get_refund,get_refund,0.9248,0.9697,0
+794,HIT-VERIFIED,I'm trying to know if there is anything new on my refund,I need help to know if there are any updates on my refund,track_refund,track_refund,0.9440,0.9677,0
+804,HIT-VERIFIED,need to report troubles with online payment,I need assistance reporting issues with online payments,payment_issue,payment_issue,0.9640,0.9943,0
+812,HIT-VERIFIED,i want help checking in which cases can i ask for a refund,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9337,0.9938,0
+814,HIT-VERIFIED,show me at what time I can reach customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9231,0.9785,0
+819,HIT-VERIFIED,"I do not have a pro account yet, help me register","I ain't registered yet, I need to create a damn pro account",create_account,create_account,0.9454,0.9969,0
+825,HIT-VERIFIED,assistance to see what hours i can call customer service,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9059,0.9195,0
+842,HIT-SEMANTIC,help seeing in what situations can I request to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9841,,0
+845,HIT-VERIFIED,help me to check ur available payment methods,"I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9575,0.9378,0
+865,HIT-VERIFIED,want assistance listing the accepted payment modalities,want help listing the accepted payment methods,check_payment_methods,check_payment_methods,0.9234,0.9808,0
+889,HIT-VERIFIED,want help seeing the current status of my reimbursement,"I want to see the damn status of my reimbursement, help me",track_refund,track_refund,0.9600,0.9624,0
+897,HIT-VERIFIED,I want assistance seeing the methods for shipment,find information about the methods for shipment,delivery_options,delivery_options,0.9440,0.9526,0
+906,HIT-VERIFIED,I want to change my user info,need help to modify my user information,edit_account,edit_account,0.9237,0.9414,0
+932,HIT-VERIFIED,correct information on premium account,correcting info on premium account,edit_account,edit_account,0.9452,0.9715,0
+933,HIT-VERIFIED,tell me what hours I can get in touch with customer support,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.8937,0.9800,0
+936,HIT-VERIFIED,how can I report troubles with online payments?,how do I inform of a problem with online payments?,payment_issue,payment_issue,0.9704,0.9523,0
+939,HIT-VERIFIED,give me informatipn about the termination of a pro account,information about the cancellation of a pro account,delete_account,delete_account,0.9400,0.9948,0
+941,HIT-VERIFIED,I need assistance requesting a refund of money,I need help receiving refunds,get_refund,get_refund,0.9260,0.9803,0
+943,HIT-VERIFIED,see in what situations can I ask for a refund,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9560,0.9829,0
+953,HIT-VERIFIED,want assistance to speak with someone,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9532,0.9971,0
+957,HIT-VERIFIED,need assistance to see in what cases can i ask for refunds,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9647,0.9944,0
+988,HIT-VERIFIED,I don't know what to do to change to the standard account,i want assistance changing tp the standard account,switch_account,switch_account,0.9069,0.9904,0
+996,HIT-VERIFIED,I need  help speaking with customer assistance,can ya help me speak wih customer assistance,contact_customer_service,contact_customer_service,0.9538,0.9570,0
+1004,HIT-SEMANTIC,help me cancelling my newsletter subscription,help me canceling the newsletter subscription,newsletter_subscription,newsletter_subscription,0.9963,,0
+1039,HIT-VERIFIED,"I cannot find the early termination fee, I need help","I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.8960,0.9695,0
+1047,HIT-VERIFIED,I am trying to see in which cases can I ask to be refunded,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9356,0.9869,0
+1065,HIT-SEMANTIC,I need assistance changing the address,help me change the address,change_shipping_address,change_shipping_address,0.9808,,0
+1091,HIT-VERIFIED,I need assistance to check your reimbursement policy,I don't know how I can check your reimbursement policy,check_refund_policy,check_refund_policy,0.9474,0.9071,0
+1100,HIT-VERIFIED,inform of payment problems,wanna inform of issues with payment,payment_issue,payment_issue,0.9496,0.9661,0
+1112,HIT-VERIFIED,"I would like to enter my shipping address , how to do it?","I have got to enter a new shipping address, how do I do it ?",set_up_shipping_address,set_up_shipping_address,0.9471,0.9641,0
+1140,HIT-VERIFIED,"I cannot pay, help reporting goddamn problems with payments",i cannot pay help me to report issues with payment,payment_issue,payment_issue,0.9531,0.9920,0
+1147,HIT-VERIFIED,need to set up the secondary shipping address,I want to set my secondary delivery address up,set_up_shipping_address,set_up_shipping_address,0.9420,0.9169,0
+1154,HIT-VERIFIED,"I have entered a wrong shipping address, I want to modify it","I entered a wrong shipping address, how do I correct it?",change_shipping_address,change_shipping_address,0.9526,0.9121,0
+1158,HIT-SEMANTIC,help changing to the premium account,i need assistance changing to the premium account,switch_account,switch_account,0.9854,,0
+1180,HIT-SEMANTIC,I do not know what I need to do to buy an article,I do not know what I have to do to buy an article,place_order,place_order,0.9906,,0
+1195,HIT-VERIFIED,i want help to see when will my item arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9416,0.9770,0
+1196,HIT-VERIFIED,need to leave a fucking review for ur products,can I leave a review about your products?,review,review,0.8952,0.9750,0
+1197,HIT-VERIFIED,i do not know what to do to request refunds,I need help receiving refunds,get_refund,get_refund,0.9341,0.9245,0
+1201,HIT-SEMANTIC,help me knowing if there are any updates on the refund,I need help to know if there are any updates on my refund,track_refund,track_refund,0.9837,,0
+1210,HIT-VERIFIED,i do not know how i can see the early termination penalties,want help to check the early termination penalties,check_cancellation_fee,check_cancellation_fee,0.9336,0.9476,0
+1236,HIT-VERIFIED,could you help me leave feedback about a product?,can you help me leave an opinion foor a product?,review,review,0.9359,0.9963,0
+1247,HIT-VERIFIED,could uhelp me report a trouble with online payment,how do I inform of a problem with online payments?,payment_issue,payment_issue,0.9125,0.9892,0
+1251,HIT-VERIFIED,"I have to check the fucking withdrawal charges, I need help",I need help  checking the withdrawal charges,check_cancellation_fee,check_cancellation_fee,0.9525,0.9961,0
+1287,HIT-VERIFIED,I am trying to chat with someone,I try to chat with somebody,contact_human_agent,contact_human_agent,0.9590,0.9623,0
+1293,HIT-VERIFIED,change details on student account,changing data on student  account,edit_account,edit_account,0.9341,0.9717,0
+1305,HIT-VERIFIED,I try to submit some feedback for your company,I need help to send my feedback for your company,review,review,0.9429,0.9497,0
+1326,HIT-VERIFIED,how can I earn some of your article?,need assistance to earn an article,place_order,place_order,0.8937,0.9242,0
+1365,HIT-VERIFIED,i do not know how to speak with an assistant,I don't know what I have to do to talk to an assistant,contact_human_agent,contact_human_agent,0.9443,0.9645,0
+1375,HIT-VERIFIED,can ya help me lits the available payment options,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9603,0.9951,0
+1393,HIT-VERIFIED,I have to see what payment options are available,I need assistance seeing the available payment options,check_payment_methods,check_payment_methods,0.9627,0.9950,0
+1394,HIT-VERIFIED,I need assistance to list the allowed payment methods,"I want to see what damn payment methods are allowed, help me",check_payment_methods,check_payment_methods,0.9520,0.9462,0
+1397,HIT-SEMANTIC,want help restoring the pin code of my user account,how can I restore my user PIN code?,recover_password,recover_password,0.9818,,0
+1414,HIT-VERIFIED,I want assistance to speak to a fucking live agent,can you help me speak with a live agent?,contact_human_agent,contact_human_agent,0.9260,0.9587,0
+1472,HIT-VERIFIED,I want assistance reporting issues with a sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9531,0.9510,0
+1488,HIT-VERIFIED,see in whnich situations can I request my money back,I try to check in what cases can I request my money back,check_refund_policy,check_refund_policy,0.9042,0.9807,0
+1489,HIT-VERIFIED,I need to see my invoices from Omar,I want help to check my damn invoice from Omar,check_invoice,check_invoice,0.9538,0.9932,0
+1500,HIT-VERIFIED,i want assistance to removce the premium account,i need assistance changing to the premium account,delete_account,switch_account,0.9358,0.9969,1
+1505,HIT-VERIFIED,where can i see my fucking bill from Sara,where do I get my damn bills from Sara?,check_invoice,get_invoice,0.9121,0.9902,0
+1508,HIT-VERIFIED,I call to send my feedback,"I need to send feedback, how can I do it?",review,review,0.8731,0.9163,0
+1556,HIT-SEMANTIC,I want assistance checking the early exit fee,"I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.9887,,0
+1568,HIT-VERIFIED,"I am looking for shipping periods, I need help to find them","I am looking for the shipping periods, how can I find them ?",delivery_period,delivery_period,0.9761,0.9223,0
+1574,HIT-VERIFIED,help me seeing the early exit fee,could you help me to see the early exit fees?,check_cancellation_fee,check_cancellation_fee,0.9788,0.9085,0
+1577,HIT-VERIFIED,assistance to see when my order is going to arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9490,0.9530,0
+1589,HIT-VERIFIED,can I order from India?,is it possible to place an order from India?,delivery_options,delivery_options,0.9532,0.9944,0
+1599,HIT-VERIFIED,show me the cancellation penalty,can you help me checking the bloody cancellation penalty?,check_cancellation_fee,check_cancellation_fee,0.9421,0.9528,0
+1601,HIT-SEMANTIC,I do not know how to notify of a sign-up error,i do not know how i could notify of a sign-up error,registration_problems,registration_problems,0.9842,,0
+1611,HIT-VERIFIED,seeing your money back policy,how do I see your money back policy?,check_refund_policy,check_refund_policy,0.9625,0.9416,0
+1623,HIT-VERIFIED,i have got to contact an agent,I want to contact an agent,contact_human_agent,contact_human_agent,0.9631,0.9767,0
+1638,HIT-VERIFIED,can you help me creating a pro account?,give me information about creating pro accounts,create_account,create_account,0.9380,0.9891,0
+1672,HIT-SEMANTIC,I call to check how soon can I expect the item,I call to check how soon can I expect my item,delivery_period,delivery_period,0.9962,,0
+1683,HIT-VERIFIED,i need help to locate the bills from Rahul,need assistance to get the bill from Rahul,check_invoice,get_invoice,0.9152,0.9860,0
+1685,HIT-VERIFIED,could you help me check my invoices from Anna?,"I need to see the invoices from Maria, can you help me?",check_invoice,check_invoice,0.8772,0.9432,1
+1693,HIT-VERIFIED,can you help me to see what delivery options I have?,"I need to see what delivery methods you offer, help me",delivery_options,delivery_options,0.9145,0.9633,0
+1699,HIT-VERIFIED,updating data on standard account,updating informtaion on standard account,edit_account,edit_account,0.9283,0.9814,0
+1711,HIT-VERIFIED,I don't know what I need to do to make a consumer claim,I want to make a consumer claim,complaint,complaint,0.9109,0.9810,0
+1720,HIT-VERIFIED,i have got to update the info included on my account,wanna update the details on my account,edit_account,edit_account,0.9338,0.9433,0
+1723,HIT-VERIFIED,help me seeing what hours I can call customer service,what hours can i get in touch with customer service,contact_customer_service,contact_customer_service,0.9389,0.9712,0
+1739,HIT-VERIFIED,I want to shop a few of your product,I want assistance to acquire several  of your product,place_order,place_order,0.9137,0.9946,0
+1757,HIT-VERIFIED,i have got to see the available payment modalities,can i see what payment payment modalities are available,check_payment_methods,check_payment_methods,0.9266,0.9736,0
+1768,HIT-SEMANTIC,i need help to notify of an issue with payment,help to notify of payment issues,payment_issue,payment_issue,0.9803,,0
+1772,HIT-VERIFIED,help me solve troubles with payments,wantr help to solve issues with payment,payment_issue,payment_issue,0.9439,0.9791,0
+1774,HIT-VERIFIED,I'm trying to rset the pwd of my user profile,i try to restore the pwd of my user profile,recover_password,recover_password,0.8718,0.9556,0
+1785,HIT-VERIFIED,awnt assistance talking to an agent,assistance talking to an agent,contact_human_agent,contact_human_agent,0.9598,0.9585,0
+1799,HIT-EXACT,changkng to basic account,changkng to basic account,switch_account,switch_account,,,0
+1803,HIT-VERIFIED,i weant help using the student account,need assistance with opening my student account,switch_account,create_account,0.9192,0.9953,1
+1804,HIT-VERIFIED,need assistance to ssubscribe to your company newsletter,need help to receive your company newsletter,newsletter_subscription,newsletter_subscription,0.9333,0.9733,0
+1807,HIT-VERIFIED,I am looking for information about the delivery period,information about the delivery period,delivery_period,delivery_period,0.9567,0.9552,0
+1815,HIT-VERIFIED,help informing of a fucking payment problem,i want help to report a payment issue,payment_issue,payment_issue,0.9229,0.9892,0
+1819,HIT-VERIFIED,I try to see th accepted payment options,want help to check the accepted payment options,check_payment_methods,check_payment_methods,0.9353,0.9665,0
+1828,HIT-VERIFIED,need assistance to see how soon can I expect theorder,i have to see how soon can i expect the shipmrnt i need help,delivery_period,delivery_period,0.9033,0.9774,0
+1841,HIT-VERIFIED,can you help me write a comment for your products?,I want help submitting my feedback about your products,review,review,0.9126,0.9620,0
+1861,HIT-VERIFIED,where to create a premium account for my daughter?,opening new premium account for daughter,create_account,create_account,0.9221,0.9704,0
+1875,HIT-VERIFIED,what do I have to do to cancel a premium account?,i dont know what to do to remove the premium account,delete_account,delete_account,0.9165,0.9912,0
+1888,HIT-VERIFIED,how do I see how soon can I expect the goddamn product?,help checking how soon can I expect the product,delivery_period,delivery_period,0.9395,0.9492,0
+1891,HIT-VERIFIED,when is my purchase gonna arrive,I am trying to see when will my purchase arrive,delivery_period,delivery_period,0.9347,0.9469,0
+1894,HIT-VERIFIED,I want assistance checking when my order is going to arrive,help me to see when my shipment is going to arrive,delivery_period,delivery_period,0.9319,0.9315,0
+1897,HIT-VERIFIED,wanna list the available payment methods can ya help me,i want help listing u payment methods,check_payment_methods,check_payment_methods,0.9392,0.9771,0
+1905,HIT-VERIFIED,I don't know how I could see the early termination penalties,want help to check the early termination penalties,check_cancellation_fee,check_cancellation_fee,0.9099,0.9222,0
+1929,HIT-VERIFIED,issues setting the shipping address up,there are issues setting up the shipping address,set_up_shipping_address,set_up_shipping_address,0.9723,0.9726,0
+1937,HIT-VERIFIED,I have to see in which cases can I request my money back,I try to check in what cases can I request my money back,check_refund_policy,check_refund_policy,0.9682,0.9898,0
+1941,HIT-VERIFIED,could ya help me to use the standard account,I need help to open a standard account,switch_account,create_account,0.9410,0.9906,1
+1961,HIT-VERIFIED,what do i need to do to check the payment methods,"I want to check your payment methods, I need assistance",check_payment_methods,check_payment_methods,0.9378,0.9588,0
+1968,HIT-VERIFIED,I want assistance contacting someone,help me to contact someone,contact_human_agent,contact_human_agent,0.9638,0.9592,0
+1969,HIT-VERIFIED,I do not know what I need to do to buy an product,I don't know what I have to do to buy a product,place_order,place_order,0.9792,0.9889,0
+1973,HIT-VERIFIED,can ugive me information about changing my delivery address,tell me more about a delivery address change,change_shipping_address,change_shipping_address,0.9534,0.9479,0
+1975,HIT-VERIFIED,"I want to update the damn user data, how could I do it?","I have to update my user account, how could I do it?",edit_account,edit_account,0.9009,0.9664,0
+2003,HIT-VERIFIED,help me to change the delivery address,want assistance to change my delivery address,change_shipping_address,change_shipping_address,0.9782,0.9797,0
+2004,HIT-VERIFIED,I need assistance seeing the early exit fee,"I have to check the early exit fee, I need assistance",check_cancellation_fee,check_cancellation_fee,0.9786,0.9954,0
+2013,HIT-VERIFIED,help me seeing at what time I can call customer assistance,need to see at what time i can contact customer service,contact_customer_service,contact_customer_service,0.9317,0.9366,0
+2020,HIT-VERIFIED,help me to check what delivery methods i can choose,I want to check what delivery methods are available,delivery_options,delivery_options,0.9496,0.9010,0
+2022,HIT-VERIFIED,assistance to speak to someone,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9311,0.9912,0
+2032,HIT-SEMANTIC,I want assistance to notify of an error with a registration,i need assistance to notify of an error with registrations,registration_problems,registration_problems,0.9875,,0
+2035,HIT-VERIFIED,can I open a premium account for my daughter?,opening new premium account for daughter,create_account,create_account,0.9493,0.9899,0
+2044,HIT-VERIFIED,how do I shop a few of your item?,I need help shopping several of your item,place_order,place_order,0.8865,0.9552,0
+2055,HIT-VERIFIED,"I want to see what shipment methods are there, I need help",where do I check what shipment methods are available?,delivery_options,delivery_options,0.9489,0.9298,0
+2059,HIT-VERIFIED,creating business account,how to create a business account,create_account,create_account,0.9726,0.9721,0
+2072,HIT-VERIFIED,is it possible to see when will my purchase arrive,I am trying to see when will my purchase arrive,delivery_period,delivery_period,0.9609,0.9864,0
+2080,HIT-VERIFIED,have a question about the cancellation of my business account,give me information about business account cancellations,delete_account,delete_account,0.9398,0.9295,0
+2102,HIT-VERIFIED,I need help to list your payment methods,i want help listing u payment methods,check_payment_methods,check_payment_methods,0.9571,0.9132,0
+2108,HIT-VERIFIED,i have got to check the rebate current status,"I have to check the status of my rebate, I need help",track_refund,track_refund,0.9535,0.9689,0
+2109,HIT-VERIFIED,is it possible to see the payment modalities?,can i see what payment payment modalities are available,check_payment_methods,check_payment_methods,0.9678,0.9453,0
+2111,HIT-VERIFIED,editing basic  account,editing data on basic account,edit_account,edit_account,0.9568,0.9564,0
+2156,HIT-SEMANTIC,assistance setting another delivery address up,help me setting another delivery address up,set_up_shipping_address,set_up_shipping_address,0.9886,,0
+2180,HIT-SEMANTIC,can i place an order from Lyon,is it possible to place an order from Lyon?,delivery_options,delivery_options,0.9828,,0
+2183,HIT-VERIFIED,can I open a basic account for my daughter?,opening new student account for daughter,create_account,create_account,0.8741,0.9580,1
+2184,HIT-VERIFIED,I don't know what I have to do to see the early exit fee,I do not know what I need to do to see the early exit charge,check_cancellation_fee,check_cancellation_fee,0.9479,0.9804,0
+2187,HIT-VERIFIED,can you help me canceling the goddamn platinum account?,I try to delete my platinum account,delete_account,delete_account,0.8906,0.9525,0
+2231,HIT-VERIFIED,their is a problem submitting a secondary delivery address,I have problems submitting the secondary delivery address,set_up_shipping_address,set_up_shipping_address,0.9798,0.9398,0
+2245,HIT-VERIFIED,i have problems with the cancellation of a student account,problems with student account cancellations,delete_account,delete_account,0.9705,0.9745,0
+2258,HIT-SEMANTIC,I do not know what I need to do to contact customer service,I don't know what I need to do to contact customer service,contact_customer_service,contact_customer_service,0.9947,,0
+2268,HIT-VERIFIED,I want assistance seeing the cancellation charge,help me check the cancellation charge,check_cancellation_fee,check_cancellation_fee,0.9633,0.9492,0
+2286,HIT-VERIFIED,I don't know how to track my reimbursement,what do I need to do to track my reimbursement?,track_refund,track_refund,0.9535,0.9452,0
+2293,HIT-VERIFIED,I don't know what to do to contact an assistant,I don't know what I have to do to talk to an assistant,contact_human_agent,contact_human_agent,0.9265,0.9767,0
+2294,HIT-VERIFIED,I want help to see in which cases can I ask for refunds,need help seeing in which situations can I request refunds,check_refund_policy,check_refund_policy,0.9606,0.9955,0
+2323,HIT-VERIFIED,I don't know what I need to do to switch to the pro account,I want assistance to open a different damn pro account,switch_account,create_account,0.8789,0.9925,1
+2328,HIT-VERIFIED,i have to demand a rebate,I want to ask for rebates,get_refund,get_refund,0.9402,0.9903,0
+2344,HIT-VERIFIED,could you help me speak to somebody?,i want help speaking to someone,contact_human_agent,contact_human_agent,0.9268,0.9448,0
+2355,HIT-VERIFIED,wanna send some feedback for ur company i need help,I need help to send my feedback for your company,review,review,0.9562,0.9896,0
+2384,HIT-VERIFIED,need assistance notifying of an issue with sign-up,I want assistance informing of issues with sign-up,registration_problems,registration_problems,0.9626,0.9885,0
+2395,HIT-VERIFIED,want assistance to see what shipment methods are there,I want to see what shipment methods are available,delivery_options,delivery_options,0.9776,0.9840,0
+2399,HIT-VERIFIED,can ay help me to inform of issues with payment,wanna inform of issues with payment,payment_issue,payment_issue,0.9653,0.9511,0
+2402,HIT-VERIFIED,where can I find information about the methods for shipping?,"I need to see the methods for shipping, how to do it?",delivery_options,delivery_options,0.9276,0.9486,0
+2404,HIT-VERIFIED,new gold account for wife,create gold accountfor wife,create_account,create_account,0.9447,0.9965,0
+2418,HIT-VERIFIED,where do I check what hours I can call customer service?,what hours can i get in touch with customer service,contact_customer_service,contact_customer_service,0.9095,0.9338,0
+2423,HIT-VERIFIED,need help speaking with a operator,I need help chatting with an operator,contact_human_agent,contact_human_agent,0.9458,0.9845,0
+2433,HIT-SEMANTIC,modify info on pro account,modifying information on pro account,edit_account,edit_account,0.9860,,0
+2438,HIT-SEMANTIC,where to notify of an error with signup?,where to notify of errors with sign-up?,registration_problems,registration_problems,0.9809,,0
+2446,HIT-VERIFIED,what payment options do you accept?,"I would like to see what payment options you accept, help me",check_payment_methods,check_payment_methods,0.9492,0.9171,0
+2463,HIT-VERIFIED,I want assistance solving a trouble with payments,wantr help to solve issues with payment,payment_issue,payment_issue,0.9445,0.9935,0
+2465,HIT-VERIFIED,i need help to reset my account password,"I forgot my account password, how t reset it?",recover_password,recover_password,0.9134,0.9730,0
+2474,HIT-VERIFIED,I have got to notify of troubles with payments,notifying of trouble with payment,payment_issue,payment_issue,0.9498,0.9732,0
+2475,HIT-SEMANTIC,help me to correct my address,help correcting my address,change_shipping_address,change_shipping_address,0.9875,,0
+2480,HIT-VERIFIED,updating info on platinum account,modifying details on platinum account,edit_account,edit_account,0.9178,0.9214,0
+2484,HIT-VERIFIED,I am trying to find information about a student account removal,question about my student account removal,delete_account,delete_account,0.9310,0.9266,0
+2488,HIT-VERIFIED,I need help to report an issue with signup,help me to report an issue with a sign-up,registration_problems,registration_problems,0.9758,0.9871,0
+2497,HIT-SEMANTIC,what do I have to do to see the allowed payment methods?,how can I see the allowed payment methods?,check_payment_methods,check_payment_methods,0.9810,,0
+2499,HIT-VERIFIED,I don't know how I can see your payment methods,is it possible to see your available payment methods?,check_payment_methods,check_payment_methods,0.9326,0.9436,0
